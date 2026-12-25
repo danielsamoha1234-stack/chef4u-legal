@@ -13,7 +13,7 @@
   --border: #ece4da;
   --text: #1f1b16;
   --muted: #6e665c;
-  --accent: #e8692c;
+  --accent: #b1430c;
   --accent-soft: #fdeee5;
 }
 @media (prefers-color-scheme: dark) {
@@ -86,24 +86,30 @@ footer {
   max-width: 760px; margin: 0 auto; padding: 0 16px 40px;
   color: var(--muted); font-size: 13px; text-align: center;
 }
+.skip{position:absolute;right:-9999px}
+.skip:focus{right:12px;top:12px;z-index:9;background:#fff;color:#1f1b16;padding:10px 14px;border-radius:10px}
+a:focus-visible{outline:3px solid #1f1b16;outline-offset:2px}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">דילוג לתוכן</a>
 <header class="top">
   <a class="brand" href="index.html">CHEF<span>4</span>U</a>
-  <nav><a href="privacy.html">פרטיות</a><a href="terms.html">תנאי שימוש</a><a href="delete-account.html">מחיקת חשבון</a><a href="credits.html">קרדיטים</a></nav>
+  <nav aria-label="מסמכים"><a href="privacy.html">פרטיות</a><a href="terms.html">תנאי שימוש</a><a href="accessibility.html">נגישות</a><a href="cancel.html">ביטול מנוי</a><a href="delete-account.html">מחיקת חשבון</a><a href="credits.html">קרדיטים</a></nav>
 </header>
-<main>
+<main id="main">
 
 <h1>CHEF4U</h1>
 <p class="lead">השף האישי שלך. כאן נמצאים המסמכים הרשמיים של האפליקציה.</p>
 <div class="cards">
   <a class="card" href="privacy.html">פרטיות</a>
   <a class="card" href="terms.html">תנאי שימוש</a>
+  <a class="card" href="accessibility.html">נגישות</a>
+  <a class="card" href="cancel.html">ביטול מנוי</a>
   <a class="card" href="delete-account.html">מחיקת חשבון</a>
   <a class="card" href="credits.html">קרדיטים</a>
 </div>
 </main>
-<footer>עדכון אחרון: 8 באוקטובר 2026 · <a href="mailto:chefforu2026@gmail.com">chefforu2026@gmail.com</a></footer>
+<footer>דניאל סמוחה, העצמאות 69, פתח תקווה · עדכון אחרון: 25 בדצמבר 2026 · <a href="mailto:chefforu2026@gmail.com">chefforu2026@gmail.com</a></footer>
 </body>
 </html>

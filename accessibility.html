@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>הצהרת נגישות · CHEF4U</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>:root {
+  --bg: #fbf8f4;
+  --surface: #ffffff;
+  --border: #ece4da;
+  --text: #1f1b16;
+  --muted: #6e665c;
+  --accent: #b1430c;
+  --accent-soft: #fdeee5;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121212;
+    --surface: #1c1c1e;
+    --border: #2c2c2e;
+    --text: #f5f5f5;
+    --muted: #a3a3a3;
+    --accent: #ff8e53;
+    --accent-soft: #2a1c14;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 400 16px/1.7 Rubik, system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+}
+a { color: var(--accent); text-underline-offset: 3px; }
+.top {
+  position: sticky; top: 0; z-index: 1;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+  padding: 14px max(16px, calc((100% - 760px) / 2));
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+.brand { font-weight: 700; font-size: 20px; color: var(--text); text-decoration: none; letter-spacing: .5px; }
+.brand span { color: var(--accent); }
+nav { display: flex; gap: 4px; flex-wrap: wrap; }
+nav a {
+  color: var(--muted); text-decoration: none; font-size: 14px;
+  padding: 6px 10px; border-radius: 999px;
+}
+nav a:hover { color: var(--text); background: var(--accent-soft); }
+nav a[aria-current="page"] { color: var(--accent); background: var(--accent-soft); font-weight: 500; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 16px 56px; }
+h1 { font-size: clamp(28px, 6vw, 38px); line-height: 1.2; margin: 8px 0 12px; }
+.lead { font-size: 18px; color: var(--muted); margin: 0 0 28px; }
+section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 20px 22px;
+  margin: 0 0 14px;
+}
+h2 { font-size: 18px; margin: 0 0 8px; }
+section p { margin: 0 0 10px; }
+section p:last-child { margin-bottom: 0; }
+ul, ol { margin: 0; padding-inline-start: 22px; }
+li { margin: 4px 0; }
+li::marker { color: var(--accent); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
+.card {
+  display: block; padding: 22px 18px; border-radius: 18px;
+  background: var(--surface); border: 1px solid var(--border);
+  color: var(--text); text-decoration: none; font-weight: 500; font-size: 17px;
+  transition: border-color .15s, transform .15s;
+}
+.card:hover { border-color: var(--accent); transform: translateY(-2px); }
+.table-wrap { overflow-x: auto; margin: 4px -6px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: start; padding: 9px 6px; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { color: var(--muted); font-weight: 500; font-size: 13px; }
+tr:last-child td { border-bottom: 0; }
+footer {
+  max-width: 760px; margin: 0 auto; padding: 0 16px 40px;
+  color: var(--muted); font-size: 13px; text-align: center;
+}
+.skip{position:absolute;right:-9999px}
+.skip:focus{right:12px;top:12px;z-index:9;background:#fff;color:#1f1b16;padding:10px 14px;border-radius:10px}
+a:focus-visible{outline:3px solid #1f1b16;outline-offset:2px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+<header class="top">
+  <a class="brand" href="index.html">CHEF<span>4</span>U</a>
+  <nav aria-label="מסמכים"><a href="privacy.html">פרטיות</a><a href="terms.html">תנאי שימוש</a><a href="accessibility.html" aria-current="page">נגישות</a><a href="cancel.html">ביטול מנוי</a><a href="delete-account.html">מחיקת חשבון</a><a href="credits.html">קרדיטים</a></nav>
+</header>
+<main id="main">
+<h1>הצהרת נגישות</h1><p class="lead">חשוב לנו שכל אחד ואחת יוכלו לבשל עם CHEF4U באופן עצמאי, שוויוני ובכבוד, גם עם מוגבלות בראייה, בשמיעה, בתנועה או בקשב. כאן כתוב מה כבר נגיש, מה עדיין לא, ואיך לפנות אלינו.</p>
+<section><h2>לפי איזה תקן אנחנו עובדים</h2><p>אנחנו מתאימים את האפליקציה לפי הנחיות WCAG 2.1 ברמה AA ולפי התקן הישראלי ת&quot;י 5568. ההתאמות נבדקו בבדיקה עצמית. עדיין לא נערכה בדיקה של מורשה נגישות, ולכן איננו מצהירים על עמידה מלאה בתקן.</p></section>
+<section><h2>מה אפשר לעשות במרכז הנגישות</h2><ul><li>להגדיל את הטקסט בכל האפליקציה, בנוסף להגדלה של המכשיר.</li><li>לבחור פרופיל מוכן בלחיצה אחת: עיוורון, ראייה ירודה, עיוורון צבעים, דיסלקציה, קשב וריכוז, אפילפסיה, קושי בתנועה, קושי בהבנה וגיל שלישי.</li><li>לעבור לגופן פשוט, להרחיב את הריווח בטקסט ולהדגיש כותרות.</li><li>להיעזר בסרגל קריאה או בחלון קריאה, ולהסתיר תמונות.</li><li>לעבור לניגודיות גבוהה (בהיר או כהה), לגווני אפור או לצבעים רגועים.</li><li>להגדיל את אזור הלחיצה ולבטל לחיצה כפולה בטעות.</li><li>להפחית תנועה ואנימציות.</li><li>להדגיש קישורים וכפתורים במסגרת.</li><li>לשמוע בעברית את המצרכים ואת שלבי ההכנה.</li><li>לבשל בפקודות קוליות, בלי לגעת במסך.</li></ul></section>
+<section><h2>התאמות בתוך האפליקציה</h2><ul><li>לכפתורים, ללשוניות ולשדות יש שם ותפקיד בעברית לקוראי המסך VoiceOver ו-TalkBack.</li><li>הודעות, תשובות במשחק ומעבר בין שלבי בישול מוכרזים בקול כשקורא מסך פועל.</li><li>כפתורים קטנים מקבלים אזור לחיצה מורחב, ליעד של 44 על 44 נקודות.</li><li>האפליקציה מכבדת את הגדרות גודל הטקסט והפחתת התנועה של המכשיר.</li></ul></section>
+<section><h2>מה עדיין לא נגיש לגמרי</h2><ul><li>תמונות וסרטונים שמשתמשים מעלים, וסרטוני YouTube, לא תמיד כוללים תיאור או כתוביות.</li><li>קישורים לאתרים ולאפליקציות אחרות אינם בשליטתנו.</li><li>ההקראה בעברית תלויה בקול עברי שמותקן במכשיר, והפקודות הקוליות תלויות בזיהוי הדיבור שלו.</li><li>סרגל הקריאה וחלון הקריאה אינם מוצגים מעל חלונות קופצים, והסתרת התמונות אינה חלה על סרטונים.</li><li>בחלק מהמסכים יש צבעים קבועים שהניגודיות הגבוהה משנה רק חלקית.</li></ul></section>
+<section><h2>נתקלתם בבעיה? ספרו לנו</h2><p>האחראי על הנגישות: דניאל סמוחה. כתבו אל <a href="mailto:chefforu2026@gmail.com">chefforu2026@gmail.com</a>, או לחצו על &quot;שליחת משוב נגישות&quot; במרכז הנגישות. כדי שנוכל לטפל מהר, כתבו באיזה מסך זה קרה, מה ניסיתם לעשות, באיזה מכשיר ואם השתמשתם בקורא מסך.</p></section>
+</main>
+<footer>דניאל סמוחה, העצמאות 69, פתח תקווה · עדכון אחרון: 25 בדצמבר 2026 · <a href="mailto:chefforu2026@gmail.com">chefforu2026@gmail.com</a></footer>
+</body>
+</html>

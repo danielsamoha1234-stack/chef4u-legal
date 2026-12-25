@@ -13,7 +13,7 @@
   --border: #ece4da;
   --text: #1f1b16;
   --muted: #6e665c;
-  --accent: #e8692c;
+  --accent: #b1430c;
   --accent-soft: #fdeee5;
 }
 @media (prefers-color-scheme: dark) {
@@ -86,14 +86,18 @@ footer {
   max-width: 760px; margin: 0 auto; padding: 0 16px 40px;
   color: var(--muted); font-size: 13px; text-align: center;
 }
+.skip{position:absolute;right:-9999px}
+.skip:focus{right:12px;top:12px;z-index:9;background:#fff;color:#1f1b16;padding:10px 14px;border-radius:10px}
+a:focus-visible{outline:3px solid #1f1b16;outline-offset:2px}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">דילוג לתוכן</a>
 <header class="top">
   <a class="brand" href="index.html">CHEF<span>4</span>U</a>
-  <nav><a href="privacy.html">פרטיות</a><a href="terms.html">תנאי שימוש</a><a href="delete-account.html">מחיקת חשבון</a><a href="credits.html" aria-current="page">קרדיטים</a></nav>
+  <nav aria-label="מסמכים"><a href="privacy.html">פרטיות</a><a href="terms.html">תנאי שימוש</a><a href="accessibility.html">נגישות</a><a href="cancel.html">ביטול מנוי</a><a href="delete-account.html">מחיקת חשבון</a><a href="credits.html" aria-current="page">קרדיטים</a></nav>
 </header>
-<main>
+<main id="main">
 
 <h1>קרדיטים ורישיונות</h1>
 <p class="lead">תודה לכל מי שהתוכן שלו עוזר ל-CHEF4U להיראות ולעבוד טוב.</p>
@@ -104,14 +108,20 @@ footer {
 <section><h2>צלילים ואנימציות</h2><p>הצלילים והאנימציות באפליקציה נוצרו על ידי CHEF4U.</p></section>
 <section><h2>אייקונים</h2><p>Lucide Icons, ברישיון ISC.</p></section>
 <section>
-  <h2>צלמים (109)</h2>
+  <h2>צלמים (474)</h2>
   <div class="table-wrap"><table>
     <thead><tr><th>מנה</th><th>צלם</th><th>רישיון</th><th>מקור</th></tr></thead>
     <tbody><tr>
-  <td>אורז אדום</td>
-  <td><a href="https://commons.wikimedia.org/wiki/File:Tomato_Rice_up-close_(1862224148).jpg" rel="noopener">Upendra Kanda</a></td>
-  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>אגריסטדה — עוף בציר ביצה ולימון</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Agristada.jpg" rel="noopener">assayas</a></td>
+  <td>Public domain</td>
   <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>אורז אדום</td>
+  <td><a href="https://unsplash.com/photos/u8oFTbtcTQM" rel="noopener">Umair Ali Asad</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
 </tr>
 <tr>
   <td>אורז מוקפץ עם ביצה וירקות</td>
@@ -120,9 +130,87 @@ footer {
   <td>Flickr</td>
 </tr>
 <tr>
+  <td>אורז מטוגן ומוקפצים</td>
+  <td><a href="https://unsplash.com/photos/MVMohJBieo4" rel="noopener">herry shani</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>אורז מטוגן עוף פיקנטי</td>
+  <td><a href="https://unsplash.com/photos/rQX9eVpSFz8" rel="noopener">Christopher Alvarenga</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>אורז מטוגן עם ביצה וירקות</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Egg_Fried_Rice.jpg" rel="noopener">Gaurav Dhwaj Khadka</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
   <td>אורז עם שעריה של סבתא</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Arabic_rice.jpg" rel="noopener">El Mono Español</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>אורז צהוב כורדי עם שקדים</td>
+  <td><a href="https://unsplash.com/photos/delicious-rice-pilaf-with-sliced-almonds-sWyasAoe25k" rel="noopener">Kier in Sight Archives</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>אורז צהוב עם צימוקים ושקדים</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Morasa_Pol%C3%B3_(Close).JPG" rel="noopener">Tamorlan</a></td>
+  <td>CC BY-SA 3.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>אורז תימני בכורכום וצימוקים</td>
+  <td><a href="https://unsplash.com/photos/a-white-plate-topped-with-yellow-rice-and-vegetables-2NSGyW5P8JQ" rel="noopener">litoon dev</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>אורזוטו אדממה עשיר בחלבון</td>
+  <td><a href="https://unsplash.com/photos/TWSXhS07spI" rel="noopener">Pirata Studio Film</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>אטריות גוצ'וג'אנג מהירות</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Korean_snack-Jjolbokki-01.jpg" rel="noopener">Beng Han Ho</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>אטריות דאן דאן</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Dan-dan_noodles,_Shanghai.jpg" rel="noopener">Steven G. Johnson</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>אטריות דן דן בגרסה מהירה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Dan-dan_noodles,_Shanghai.jpg" rel="noopener">Steven G. Johnson</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>אטריות דן דן חריפות</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Dan-dan_noodles,_Shanghai.jpg" rel="noopener">Steven G. Johnson</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>אטריות יוגורט קרמיות</td>
+  <td><a href="https://unsplash.com/photos/nfNjbLdMY4E" rel="noopener">Huong Do</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>אטריות סינגפור כשרות</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Singapore_Fried_Noodles_-_Unithai_2025-05-07.jpg" rel="noopener">Andy Li</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -132,9 +220,63 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
-  <td>אקלרים במילוי קרם פטיסייר</td>
-  <td><a href="https://commons.wikimedia.org/wiki/File:Eclair_with_a_fork.jpg" rel="noopener">Fran1812</a></td>
+  <td>אלוטה - תירס רחוב מקסיקני כשר</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Elote_recipe.jpg" rel="noopener">SimpleFoodie</a></td>
+  <td>Public domain</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>אלמודרוטה — פשטידת חצילים וגבינות ספרדית</td>
+  <td><a href="https://unsplash.com/photos/Y9iaZNbUHtQ" rel="noopener">Moira Nazzari</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>אמפנדס בשר ארגנטינאי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Fried_Argentine_beef_empanadas_served_on_a_tray.jpg" rel="noopener">Horacio Cambeiro</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>אמריצארי קולצ'ה הודי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Amritsari_kulcha_chana.jpg" rel="noopener">LittleT889</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>אננס צלוי עם גבינת קוטג' ודבש</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Candle_salad.JPG" rel="noopener">Rachel.ehmke</a></td>
+  <td>Public domain</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>אסקויטס תירס מקסיקני</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Esquites_asados_con_chile_y_champi%C3%B1ones.jpg" rel="noopener">Pequeño mar</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>אפאם - פנקייק אורז הודי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Paalappam.JPG" rel="noopener">Jomesh at Malayalam Wikipedia</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/3.0" rel="noopener">CC BY 3.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>אצבעות בטטה אפויות</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Baked_Sweet_Potato_Fries_With_Rosemary_and_Parmesan_-_8420845814.jpg" rel="noopener">Thriving Vegetarian</a></td>
+  <td>CC BY 2.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>אקלרים במילוי קרם פטיסייר</td>
+  <td><a href="https://unsplash.com/photos/tas-1lvQE6Q" rel="noopener">Razvan Mirel</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>ארפה קון קסו</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Arepa_%26_scrambled_eggs.jpg" rel="noopener">Gabriel Garcia Marengo</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -144,10 +286,34 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>באן טראנג נואונג</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Pizzabanhtrangnuong.JPG" rel="noopener">Huutai11791</a></td>
+  <td>CC BY-SA 3.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>באן מי עוף ויאטנמי</td>
+  <td><a href="https://unsplash.com/photos/smv9xho-dnE" rel="noopener">Maria Klichik</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>באן מי עוף וייטנאמי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Special_Baguette_(B%C3%A1nh_m%C3%AC)_-_Banh_Mi_Ancient_Saigon_2024-12-20.jpg" rel="noopener">Andy Li</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
   <td>בבקה שוקולד</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Chocolate_Babka_-_31706252800.jpg" rel="noopener">Joy</a></td>
   <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
   <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>בולונז עוף</td>
+  <td><a href="https://unsplash.com/photos/rQCBC9EgoDE" rel="noopener">Zayed Ahmed Zadu</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
 </tr>
 <tr>
   <td>בוריטו שעועית וגבינה</td>
@@ -163,8 +329,26 @@ footer {
 </tr>
 <tr>
   <td>בורשט אדום</td>
-  <td><a href="https://commons.wikimedia.org/wiki/File:Borscht_with_bread.jpg" rel="noopener">Juerg Vollmer from Zürich, Schweiz</a></td>
-  <td><a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a></td>
+  <td><a href="https://unsplash.com/photos/U9DW1GGTTXw" rel="noopener">Rasmus Gundorff Sæderup</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>בטטה קרם ברולה צלויה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:2014_0531_Cr%C3%A8me_br%C3%BBl%C3%A9e_Doi_Mae_Salong.jpg" rel="noopener">Takeaway</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>בטטות אפויות במילוי שעועית וגבינה</td>
+  <td><a href="https://unsplash.com/photos/brown-and-green-food-on-brown-wooden-table-N_d8zfPej7U" rel="noopener">The Fry Family Food Co.</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>בינגסו מנגו קוריאני</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Mango_bingsu_0a.jpg" rel="noopener">CYAN</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -174,9 +358,57 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>ביצי חמינדוס עיראקיות</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Huevos_Haminados_shelled_and_unshelled.jpg" rel="noopener">Ll1324</a></td>
+  <td>CC0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>ביצי פסטו</td>
+  <td><a href="https://unsplash.com/photos/4zm5e0ZgYjE" rel="noopener">Alison Marras</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
   <td>ביצים ממולאות</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Deviled_eggs_closeup.jpg" rel="noopener">Michele Ursino</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>ביצים משולבות - פרמבלד</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Wien_20150820_121835.jpg" rel="noopener">eugrus</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>ביריאני עוף ביתי</td>
+  <td><a href="https://unsplash.com/photos/ysmeQt1dzcw" rel="noopener">Mario Raj</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>ביריה טאקוס בקר</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Birria_tacos_at_Teddy%27s_Red_Tacos_in_Venice,_California.jpg" rel="noopener">T.Tseng</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>בליני — פנקייקים דקים עם גבינה</td>
+  <td><a href="https://unsplash.com/photos/sagbH96tr1w" rel="noopener">Kate Mishchankova</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>בצלים מבושלים בתיבול עז</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Baked_onions.jpg" rel="noopener">FranHogan</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>בקולה מרוקאית</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Ary-beqqola_framidjo%C3%BB.JPG" rel="noopener">Lucyin</a></td>
+  <td>CC BY-SA 4.0</td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -186,15 +418,123 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>בראוניז יוגורט יווני 3 מרכיבים</td>
+  <td><a href="https://unsplash.com/photos/S2KGqxh-10E" rel="noopener">Larissa Uemura</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>בראוניז מוצ'י</td>
+  <td><a href="https://unsplash.com/photos/1rqk6XVnw44" rel="noopener">Michelle Tsang</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>ברוקיז</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Homemade_brookie_with_no_crumbs.jpg" rel="noopener">Anitalillie</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>ברוקיז - השילוב המושלם</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Brookies.png" rel="noopener">Drewyoungblood7</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>בריסל קונג פאו</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Brussels_sprouts_-_Stone_and_Embers_-_Nov_2018_-_Sarah_Stierch_01.jpg" rel="noopener">Missvain</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>ג'ויג'ה קבב עוף בזעפרן</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Joojeh-kabab.JPG" rel="noopener">Nasser-sadeghi</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
   <td>ג'חנון תימני לשבת בבוקר 🥐</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Jachnun%2C_grated_tomato%2C_skhug_and_a_boiled_egg.jpg" rel="noopener">Maor X</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>ג'רק צ'יקן ג'מייקני</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Jerk_chicken_as_served_july_05.jpg" rel="noopener">Unknown</a></td>
+  <td><a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>גבינת ברי אפויה עם צ'ילי קריספ</td>
+  <td><a href="https://unsplash.com/photos/u8MsascL37s" rel="noopener">Tamara Harhai</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>גואוטייה - כיסונים סיניים</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Beef_and_corn_potstickers.jpg" rel="noopener">Fumikas Sagisavas</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
   <td>גולש הונגרי</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Hungarian_Goulash_Recipe.png" rel="noopener">Valeva1010</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>גומן — עלי קייל ברוטב שום ושמן</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Saut%C3%A9ed_Kale_with_Garlic_and_Shredded_Carrots_(7162154997).jpg" rel="noopener">Jennifer from Vancouver, Canada</a></td>
+  <td>CC BY 2.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>גונדי פרסי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Gondi_with_chicken_and_carrots.jpg" rel="noopener">Nizzan Cohen</a></td>
+  <td>CC BY 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>גזר מזוגג בהריסה ודבש</td>
+  <td><a href="https://unsplash.com/photos/igQWGqc8zHs" rel="noopener">Clark Douglas</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>גיגנטס — שעועית לבנה בתנור ברוטב עגבניות</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Gigandes_plaki.jpg" rel="noopener">Hevesli</a></td>
+  <td>Public domain</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>גלידת וניל עוגיות בנינג'ה קרימי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Cookies_and_cream.JPG" rel="noopener">BrokenSphere</a></td>
+  <td><a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>גלידת וניל עם שמן זית ומלח ים</td>
+  <td><a href="https://unsplash.com/photos/oY74As6S3n8" rel="noopener">Bon Vivant</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>גלידת פירות קפואים מגורדים</td>
+  <td><a href="https://unsplash.com/photos/a-scoop-of-vibrant-pink-sorbet-in-a-white-bowl-UR9HktuHHtk" rel="noopener">Shelley Johnson</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>גלידת קוטג' ודבש</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:01._varenyky_with_cheese_-_cottage_cheese.jpg" rel="noopener">Валентина Тимків</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>גלידת רחת לוקום ומי ורדים</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Turkish_Delight_-_Zaytinya_-_March_2018_-_Sarah_Stierch_07.jpg" rel="noopener">Missvain</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a></td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -210,9 +550,105 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>גריבה שקדים</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Almond_Biscuit_Bakery.JPG" rel="noopener">Triv.rao</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>גרינגאס מקסיקני כשר</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Una_gringa_por_dentro.jpg" rel="noopener">Aldofavila</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>דאל — תבשיל עדשים צהובות הודי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Dal_Baati_2.jpg" rel="noopener">Gannu03</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>דאמפלינגס בלנקט פריכים</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Gyoza_@_Djizan_Ramen_@_Lyon_(40069548495).jpg" rel="noopener">Guilhem Vellut</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>דג בסגנון שרימפס בחמאת שום ולימון</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Butter_Garlic_Shrimp_(with_rice),_Haleiwa,_Hawaii.jpg" rel="noopener">Zheng Zhou</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>דג בסחוג וכוסברה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Moroccan_Fish_with_Chickpeas_and_Potatoes.jpg" rel="noopener">HaJunkiyada</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>דג בצ'רמולה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Tagine_au_poisson.jpeg" rel="noopener">Hamza MACHMOUME</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>דג בקלה בחלב קוקוס במחבת אחת</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Fish_curry.JPG" rel="noopener">Vibitha vijay</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>דולמה כרוב עיראקית</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Postna_sarma_(vegetarian_sarma,_Cuisine_of_Serbia).jpg" rel="noopener">Petar Milošević</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>דולמה סילקה כורדית</td>
+  <td><a href="https://unsplash.com/photos/xKrZXq9etDU" rel="noopener">Israel Albornoz</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>דונאט קרם ברולה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Cr%C3%A8me_br%C3%BBl%C3%A9e_donut.JPG" rel="noopener">Tokumeigakarinoaoshima</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
   <td>דורו וואט — תבשיל עוף אתיופי</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Ethiopian_wat.jpg" rel="noopener">stu_spivack</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>דייסת שיבולת שועל עם אגס</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Oatmeal_(4365201561).jpg" rel="noopener">Katrin Gilger</a></td>
+  <td>CC BY-SA 2.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>דפינה מרוקאית</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Cholent_during_cooking.jpg" rel="noopener">Newmila</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>דפינה מרוקאית לשבת</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Chamin.jpg" rel="noopener">en:User:AlexMilkis</a></td>
+  <td>Public domain</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>האני צ'ילי פוטייטו</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Honey_chilli_potato_2.jpg" rel="noopener">Gannu03</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>הולישקס — כרוב ממולא בחמוץ-מתוק</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:020251214_0008_cabbage_rolls.jpg" rel="noopener">Marsilar</a></td>
+  <td>CC BY-SA 4.0</td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -228,21 +664,45 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>וופל מאצ'ה יפני</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Waffle_en_Mr_Juice.jpg" rel="noopener">MarcoA01701870</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
   <td>ויסיסואז — מרק כרישה ותפוחי אדמה קר</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Vichyssoise.jpg" rel="noopener">BocaDorada</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a></td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
-  <td>זיגני — תבשיל עדשים אתיופי</td>
-  <td><a href="https://commons.wikimedia.org/wiki/File:Addis-Abeba-Cuisine_%C3%A9thiopienne_(13).jpg" rel="noopener">Ji-Elle</a></td>
-  <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>זעלוק מרוקאי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Zaalouk_01.jpg" rel="noopener">Arnaud 25</a></td>
+  <td>CC0</td>
   <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>זרשק פולו עם עוף</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Zereshk_polo.jpg" rel="noopener">Wikimedia Commons user</a></td>
+  <td>Public domain</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>חביתונים רכים של ביצה ובננה</td>
+  <td><a href="https://unsplash.com/photos/OWwYniuOyiU" rel="noopener">Kelsey Curtis</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
 </tr>
 <tr>
   <td>חביתת עשבי תיבול</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Omelette_with_bread_and_parsley_01.jpg" rel="noopener">Krzysztof Golik</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>חורש גיימה פרסי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Making_Khoresh_Gheimeh_5.jpg" rel="noopener">Roozitaa</a></td>
+  <td>CC BY-SA 3.0</td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -252,9 +712,63 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>חזה הודו עסיסי בסיר בישול איטי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Turkey_breast_-_December_2025_-_Sarah_Stierch.jpg" rel="noopener">Missvain</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>חטיף שוקולד דובאי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Dubai_chocolate_on_a_plate_02.jpg" rel="noopener">Ionenlaser</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>חטיף שוקולד דובאי ביתי</td>
+  <td><a href="https://unsplash.com/photos/B3RypvTfw-w" rel="noopener">Tamanna Rumee</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>חטיפי גרנולה אפויים עם תמרים</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Granola_bars.jpg" rel="noopener">LironOmri12</a></td>
+  <td>CC0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>חטיפי דגנים מלוחים-מתוקים</td>
+  <td><a href="https://unsplash.com/photos/gVxYdKpmKmU" rel="noopener">Tetiana Shyshkina</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
   <td>חילבה תימנית ביתית</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Hilbah_(cropped).png" rel="noopener">شرعب السلام</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>חינקלי גאורגי</td>
+  <td><a href="https://unsplash.com/photos/SlU5U0SAWA0" rel="noopener">Athithan Vignakaran</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>חמוצים וחמאת בוטנים</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Pb_pickle_sandwich_complete.png" rel="noopener">Crunchydillpickle</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>חמין סבתא לשבת 🍲</td>
+  <td><a href="https://unsplash.com/photos/6mCyvI55hTY" rel="noopener">P.O.sitive Negative</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>חצ'אפורי אימרולי — לחם גבינה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Georgian_Khachapuri_cheese_bread.jpg" rel="noopener">Jon Gudorf Photography</a></td>
+  <td>CC BY-SA 2.0</td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -271,8 +785,14 @@ footer {
 </tr>
 <tr>
   <td>חצילים מטוגנים בשום ופטרוזיליה</td>
-  <td><a href="https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Fried_Eggplant_Slices.jpg" rel="noopener">HaJunkiyada</a></td>
-  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td><a href="https://unsplash.com/photos/UdsV2iVWVOc" rel="noopener">Natalia Gusakova</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>חריימה לובית — דג ברוטב אדום חריף</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:%D7%A6%D7%9C%D7%97%D7%AA_%D7%97%D7%A8%D7%99%D7%99%D7%9E%D7%94.png" rel="noopener">Bar.levy141</a></td>
+  <td>CC BY-SA 4.0</td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -282,9 +802,51 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>חרצ'ו — מרק בקר ואגוזים גרוזיני</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Kharcho_meat_soup.jpg" rel="noopener">A.Savin</a></td>
+  <td>CC BY-SA 3.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
   <td>טאג׳ין עוף בלימון כבוש וזיתים</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Moroccan_food-Chicken_tagine_with_preserved_lemons_and_olives-02.jpg" rel="noopener">Foodista</a></td>
   <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>טאקו ביריה כשר (קסקאבירייה)</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Tacos_de_Barba_Birria_9.jpg" rel="noopener">City Foodsters</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>טאקו בקר קריספי עם איולי שום-ליים</td>
+  <td><a href="https://unsplash.com/photos/JiRSy0GfqPA" rel="noopener">Tai's Captures</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>טאקו שעועית שחורה ואבוקדו</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Vegetables_and_Black_Bean_Tacos_(7212559656).jpg" rel="noopener">Jennifer from Vancouver, Canada</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>טאקויאקי יפני</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Honkeohtako%27s_takoyaki,_Osaka;_December_2013_(07).jpg" rel="noopener">City Foodsters</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>טאקוס ביריה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Tacos_de_Barba_Birria_9.jpg" rel="noopener">City Foodsters</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>טאקוס גבינת קוטג ויראלי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Wrap_up_and_done_(3250921760).jpg" rel="noopener">Miia Ranta from Finland</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a></td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -300,9 +862,111 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>טבעות בצל פריכות ב-4 מרכיבים</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Hand-Made_Crispy_Onion_Rings.jpg" rel="noopener">City Foodsters</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>טוסט יוגורט ויראלי</td>
+  <td><a href="https://unsplash.com/photos/eHD7uqva6qE" rel="noopener">Nico Wijaya</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>טוסט שעועית עשיר ומזין</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Beans_on_toast_-_Vios_2024-01-09.jpg" rel="noopener">Andy Li</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>טוקבוקי קוריאני חריף</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Korean.snacks-Tteokbokki-08.jpg" rel="noopener">by jetalone (flickr)</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>טורטה שוקולד עשירה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Chocolate_fudge_cake.jpg" rel="noopener">Tracy Hunter from Kabul,, Afghanistan</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>טורטייה ספרדית - חביתת תפוחי אדמה ובצל</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Tortilla_espa%C3%B1ola_con_patatas_y_cebolla.jpg" rel="noopener">Juan Emilio Prades Bel</a></td>
+  <td>CC BY 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
   <td>טורטיית ביצים וירקות לבוקר</td>
-  <td><a href="https://commons.wikimedia.org/wiki/File:Bacon_Kale_Breakfast_Burrito_(8429773809).jpg" rel="noopener">Cajsa Lilliehook from Portland</a></td>
-  <td><a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a></td>
+  <td><a href="https://unsplash.com/photos/1r_k74aEK58" rel="noopener">Gonzalo Mendiola</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>טורנדו פוטטו ספירלי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Annotopia-Vischering-04672.jpg" rel="noopener">Rainer Halama</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>טחינה מתובלת</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Tahini_Sauce.JPG" rel="noopener">Miansari66</a></td>
+  <td>CC0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>טיבס בקר אתיופי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Mutton_tibs_and_injera.jpg" rel="noopener">ShanaliCT</a></td>
+  <td>CC BY 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>טייטר טוטס צ'ילי וגבינה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Tot-chos_(28840812933).jpg" rel="noopener">HarshLight</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>טימיסו יוגורט וחלבון</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Tiramisu_in_a_round_glass_container.jpg" rel="noopener">Maggie Hoffman</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>טירמיסו יוגורט בריא</td>
+  <td><a href="https://unsplash.com/photos/fvqDNoEFM-k" rel="noopener">Alexey Mozgolin</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>טירמיסו מאצ'ה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Matcha_Tiramisu_Cake.jpg" rel="noopener">MichaellaaRubio</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>טירמיסו מאצ'ה ירוק</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Matcha_Tiramisu_Cake.jpg" rel="noopener">MichaellaaRubio</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>טירמיסו מאצ'ה מודרני</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Matcha_Tiramisu_Cake.jpg" rel="noopener">MichaellaaRubio</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>טנגהולו - שיפודי פירות בזגוגית סוכר</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Tanghulu_vendor_-_Tamsui,_Taiwan_(2017).jpg" rel="noopener">Riblet15</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>טנגהולו פירות קריסטל</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Tanghulu_vendor_-_Tamsui,_Taiwan_(2017).jpg" rel="noopener">Riblet15</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -318,6 +982,30 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>ירכי עוף בלימון, שום ותפוחי אדמה</td>
+  <td><a href="https://unsplash.com/photos/two-bowls-of-food-with-lemons-meat-and-vegetables-xgDsiUC5p-w" rel="noopener">Babs Gorniak</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>כוסות קינוח פיסטוק וכנאפה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Cheese_kunafa_at_Agasi,_Lajpat_Nagar,_Delhi_(2025-10-04).jpg" rel="noopener">Contrapunctus-1</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>כיסוני שמיכה מהירים</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Jiaozi-close-look.jpg" rel="noopener">Unknown</a></td>
+  <td><a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>כליצ'ה במילוי תמרים</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Klaicha.jpg" rel="noopener">Miansari66</a></td>
+  <td>Public domain</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
   <td>כנאפה אישית עם גלידה</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Homemade_knafeh_with_pistachios.jpg" rel="noopener">HaJunkiyada</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
@@ -330,21 +1018,105 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
-  <td>כרובית מטוגנת בציפוי</td>
-  <td><a href="https://commons.wikimedia.org/wiki/File:Fried_cauliflower_and_potatoes.jpg" rel="noopener">Shadster</a></td>
-  <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>כפתאות עוף ברוטב ראס אל חנות מרוקאי</td>
+  <td><a href="https://unsplash.com/photos/Excen-koC2s" rel="noopener">Nadja Oertlin</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>כרוב מלוכלך</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Roasted_cabbage_with_lemon_(7538286036).jpg" rel="noopener">Lablascovegmenu</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>כרוב ניצנים קריספי ברוטב גוג'וצ'אנג</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Roasted_Brussels_sprouts_-_December_2023_-_Sarah_Stierch_02.jpg" rel="noopener">Missvain</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>כרובית אפויה ברוטב טחינה ופטרוזיליה</td>
+  <td><a href="https://unsplash.com/photos/a-person-pouring-sauce-on-a-plate-of-food-UXepg0MN8dQ" rel="noopener">tonny huang</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>כרובית מטוגנת בציפוי</td>
+  <td><a href="https://unsplash.com/photos/WScUzPUGkQQ" rel="noopener">Dynamic Wang</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
   <td>כרובית שלמה צלויה</td>
-  <td><a href="https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_%E2%80%93_Whole_roasted_cauliflower.jpg" rel="noopener">HaJunkiyada</a></td>
+  <td><a href="https://unsplash.com/photos/PnWDDGNJzg0" rel="noopener">Tosca Olivi</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>כריך איטלקי קצוץ</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Chopped_Italian_sandwich.jpg" rel="noopener">LittleT889</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>כריך אלביס: חמאת בוטנים, בננה ובייקון טלה</td>
+  <td><a href="https://unsplash.com/photos/iFa7eAcmfs8" rel="noopener">Kashish Lamba</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>כריך חמאת בוטנים ומלפפון חמוץ</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Peanut_butter_pickle_sandwich_(cropped).png" rel="noopener">Crunchydillpickle</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>כריך חמאת בוטנים וסרירצ'ה</td>
+  <td><a href="https://unsplash.com/photos/aoL9hUhSnHQ" rel="noopener">The Design Lady</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>כריך חמאת בוטנים וצ'ילי חריף</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Chicken_Satay_(54029806221).jpg" rel="noopener">Thank You (25 Millions ) views from Fresno, USA</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>לאטה בננה ברד מפנק</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Banana_bread,_WatchHouse_Seven_Dials_2025-11-16.jpg" rel="noopener">Cory Doctorow</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
   <td>לביבות גבינה</td>
-  <td><a href="https://commons.wikimedia.org/wiki/File:Var%C5%A1k%C4%97%C4%8Diai.jpg" rel="noopener">Sirex at Lithuanian Wikibooks</a></td>
-  <td><a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a></td>
+  <td><a href="https://unsplash.com/photos/zoCJUIiu32Y" rel="noopener">Valeriya Avdeeva</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>לביבות ספרדיות עם תבלינים</td>
+  <td><a href="https://unsplash.com/photos/person-holding-a-plate-with-bread-cLnuyhnuaTc" rel="noopener">Max Griss</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>לבלבי — מרק חומוס תוניסאי חריף</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Lablabi_1.JPG" rel="noopener">Touzrimounir</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>לגמן בוכרי — אטריות עם בשר וירקות</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Lagman_avec_salade_et_chou_ferment%C3%A9,_restaurant_Boukhara,_Lyon_(2021).jpg" rel="noopener">Sebleouf</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>לוביו — תבשיל שעועית אדומה עם אגוזים</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Lobio_with_nuts.jpg" rel="noopener">Georgian Recipes at Georgia About</a></td>
+  <td>CC BY 3.0</td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -360,10 +1132,34 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
-  <td>לחם מחמצת כפרי</td>
-  <td><a href="https://commons.wikimedia.org/wiki/File:6312_sourdough_bread.jpg" rel="noopener">Virtual-Pano</a></td>
-  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>לזניית כיסונים אסייתית</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Meaty_Lasagna_8of8_(8736299782).jpg" rel="noopener">Breville USA</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
   <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>לחם כורדי שטוח</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Nan_Bismil_2010.JPG" rel="noopener">MikaelF</a></td>
+  <td>CC BY-SA 3.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>לחם מחמצת כפרי</td>
+  <td><a href="https://unsplash.com/photos/yL9qjDDmmMU" rel="noopener">Vicky Ng</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>לחם שטוח גבינת קוטג'</td>
+  <td><a href="https://unsplash.com/photos/yoZPTKNWeBM" rel="noopener">iuliu illes</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>לחמניות באו מאודות עם עוף בציפוי פריך</td>
+  <td><a href="https://unsplash.com/photos/5dtZP2HJUd8" rel="noopener">Joan Tran</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
 </tr>
 <tr>
   <td>לחמניות בריוש</td>
@@ -372,9 +1168,69 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>ליחם בעג'ין — מאפים פתוחים עם בשר ועגבניות</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Ac%C4%B1l%C4%B1_Lahmacun.jpg" rel="noopener">Garrett Ziegler</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>לנגוש — לחם מטוגן עם שום ושמנת</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Langos_Eger_Hungary.jpg" rel="noopener">sikeri</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מאפה פסטינה חמאה ופרמזן</td>
+  <td><a href="https://unsplash.com/photos/708OpfCW4H8" rel="noopener">Yalamber Limbu</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>מאפינס לחם בננה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Banana_Muffins_(2512107493).jpg" rel="noopener">Mack Male</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מאפינס מלוחים גבינה וזיתים</td>
+  <td><a href="https://unsplash.com/photos/a-plate-of-golden-brown-savory-muffins-with-cheesy-tops-_4UDXsz3I5A" rel="noopener">Mihály Vereb</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
   <td>מג׳דרת בורגול</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Mujaddara_-_My_own_style.JPG" rel="noopener">Tamorlan</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מומו טנדורי הודי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Tandoori_momos.jpg" rel="noopener">Lillottama</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מומוס טנדורי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Hot_and_Garlic_Tandoori_momos_01.jpg" rel="noopener">YKanchan07</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מוס שוקולד ואבוקדו קטיפתי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Avocado_Ice_Cream_Dessert_@_Seviche,_Louisville,_KY_-_Avocado_ice_cream,_dulce_de_leche,_bourbon_truffle_%22pit%22_chocolate_shell,_coffee_pine_nut_soil_(2013-05-18_by_Navin75).jpg" rel="noopener">Navin75</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מוס שוקולד מריר וחלב קוקוס</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Chocolate_coffee_mousse.jpg" rel="noopener">Lu from Seattle, USA</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מוסקה צמחונית עם בשמל פרווה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Eggplant_Potato_Moussaka_(43128259612).jpg" rel="noopener">Joey Doll</a></td>
+  <td>CC BY 2.0</td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -384,15 +1240,81 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>מופלטה מרוקאית</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Mufletta.JPG" rel="noopener">Gilabrand</a></td>
+  <td>CC BY-SA 3.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
   <td>מוקפץ בקר ואטריות עם ירקות</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Beef_Stir-fried_Noodles_-_Frank's_Noodle_House.jpg" rel="noopener">TurquoiseGoose</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
-  <td>מחשי קוסא חלבי — קישואים ממולאים ברוטב חמוץ-מתוק</td>
+  <td>מוקפץ עוף וירקות צבעוני</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Kai_phat_khing.jpg" rel="noopener">Takeaway</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מחית אבוקדו ובננה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Starting_solids_-_homemade_baby_food_in_a_bowl.jpg" rel="noopener">MAKY.OREL</a></td>
+  <td>CC0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מחית בטטה חלקה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Whole_Foods_mashed_sweet_potatoes_-_November_2023_-_Sarah_Stierch.jpg" rel="noopener">Missvain</a></td>
+  <td>CC BY 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מחית דלעת ותפוח עץ מאודה</td>
+  <td><a href="https://unsplash.com/photos/CJj2iQn6IsE" rel="noopener">Rachel Loughman</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>מחית עדשים כתומות וגזר</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Kasvissosekeitto.jpg" rel="noopener">Tiia Monto</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מחשי קוסא חאלבי — קישואים ממולאים ברוטב חמוץ-מתוק</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Stuffed_Zucchini_Cooking_in_Newton_Massachusetts.jpg" rel="noopener">EgorovaSvetlana</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מי איהם</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Mie_ayam_lima_ribu_rupiah.jpg" rel="noopener">Wiwik P</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מילקשייק שוקולד ואבוקדו</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Avocado_Chocolate_Shake,_July_2025.jpg" rel="noopener">Ralff Nestor Nacor</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מיסיר וואט — תבשיל עדשים אדומות אתיופי</td>
+  <td><a href="https://unsplash.com/photos/mrxOA1hMgEM" rel="noopener">Nathan Dumlao</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>מיצ'י — נקניקיות בקר רומניות על הגריל</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Mititei_or_mici.jpg" rel="noopener">Marcmiquel</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מלאווי תוניסאי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:%D9%85%D9%84%D8%A7%D9%88%D9%8A.JPG" rel="noopener">Ovva olfa</a></td>
+  <td>CC BY-SA 4.0</td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -402,9 +1324,81 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>מלוחייה עם עוף</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Molokheya_hi_res.JPG" rel="noopener">Yosi I</a></td>
+  <td>CC BY 2.5</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מלון עם חזה בקר מעשן</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Prosciutto_con_melone_IMGP0936.jpg" rel="noopener">Nikodem Nijaki</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מלידה — מתוק קוקוס ואורז שטוח של בני ישראל</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Sweet_Avalakki.jpg" rel="noopener">Vidya pmysore</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>ממולאים חאלביים ברוטב תמרהינדי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Tomates_farcies.jpg" rel="noopener">Véronique PAGNIER</a></td>
+  <td>CC BY-SA 3.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>ממליגה עם גבינה ושמנת</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Polenta_with_sour_cream_and_cheese.jpg" rel="noopener">AlessioRO</a></td>
+  <td>CC BY 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
   <td>מנאקיש זעתר</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Israeli_zaatar_manakeesh.jpg" rel="noopener">Nsaum75</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מנגו סטיקי רייס</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Mango_sticy_rice_(3859549574).jpg" rel="noopener">Dennis Wong from Hong Kong, Hong Kong</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מנגו עם אבקת צ'ילי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Pickled_Mango.png" rel="noopener">angelcandy.baby</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מנמן — ביצים בעגבניות ופלפלים בסגנון טורקי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Turkish_egg_dish_Menemen.jpg" rel="noopener">E4024</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מסבחה חומוס חם</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:%D7%9E%D7%A9%D7%95%D7%95%D7%90%D7%A9%D7%94.JPG" rel="noopener">Itzuvit</a></td>
+  <td>CC BY-SA 3.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מסגוף - דג צלוי עיראקי</td>
+  <td><a href="https://unsplash.com/photos/1r0ZjbaQF9I" rel="noopener">Alina Bosakova</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>מסמן מרוקאי במילויים</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Msemen.jpg" rel="noopener">Madapineapple</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מעורב ירושלמי על האש 🥩</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Meurav_yerushalmi_food_of_the_gods.jpg" rel="noopener">talia</a></td>
+  <td>CC BY-SA 2.0</td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -420,6 +1414,24 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>מק אנד צ'יז אפוי ויראלי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Flickr_stuart_spivack_173603796--Macaroni_and_cheese.jpg" rel="noopener">Stuart Spivack from Cleveland, Ohio, USA</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מקלות ברוקולי וגזר מאודים</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Steamed_broccoli_and_red_cabbage_-_Col_roja_y_br%C3%A9col_al_vapor_(4817782946).jpg" rel="noopener">Lablascovegmenu from London</a></td>
+  <td>CC BY 2.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מקרוד — עוגיות סולת ותמרים</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Makrouds.JPG" rel="noopener">Mourad Ben Abdallah</a></td>
+  <td>Public domain</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
   <td>מקרון צרפתי</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:French_macaroons.jpg" rel="noopener">Shisma (talk)</a></td>
   <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
@@ -432,10 +1444,22 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
-  <td>מרק בשר תימני עם חוויאג׳</td>
-  <td><a href="https://commons.wikimedia.org/wiki/File:Yemenite_beef_leg_soup.jpg" rel="noopener">Eli Shany</a></td>
-  <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>מקרוני אנד צ'יז עם דבש חריף</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Macaroni_and_Cheese_(5000507590).jpg" rel="noopener">Vancouver Bites! from Vancouver, Canada</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a></td>
   <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מרק אטריות בקר טאיוואני</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Taiwanese_Beef_Noodle_Soup.jpg" rel="noopener">Jjj84206</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מרק בשר תימני עם חוויאג׳</td>
+  <td><a href="https://unsplash.com/photos/RVWHhDVjBNI" rel="noopener">Rimsha Noor</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
 </tr>
 <tr>
   <td>מרק כרובית קטיפתי</td>
@@ -444,15 +1468,51 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
-  <td>מרק לגמה תימני</td>
-  <td><a href="https://commons.wikimedia.org/wiki/File:Yemenite_beef_leg_soup.jpg" rel="noopener">Eli Shany</a></td>
-  <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>מרק לזניה</td>
+  <td><a href="https://unsplash.com/photos/gw83j8eNPg4" rel="noopener">Corryn Burtenshaw</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>מרק מלאטנג ביתי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Malatang_from_Hope_Tree_(20220226172344).jpg" rel="noopener">N509FZ</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
   <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מרק עדשים אדומות טורקי</td>
+  <td><a href="https://unsplash.com/photos/OMcrCX6wDpU" rel="noopener">Jade Aucamp</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>מרק עדשים וחיטה כורדי</td>
+  <td><a href="https://unsplash.com/photos/a-bowl-of-soup-with-a-garnish-of-parsley-pRIgTRvDJrU" rel="noopener">Dextar Studio</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
 </tr>
 <tr>
   <td>מרק עדשים כתומות עשיר בברזל</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Homemade_Lentil_Soup_-_Lavash_2025-02-10.jpg" rel="noopener">Andy Li</a></td>
   <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מרק עוף יהודי קלאסי — &quot;הפניצילין היהודי&quot; 🍜</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Chickensoup.jpg" rel="noopener">gran</a></td>
+  <td>CC BY 3.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מרק עוף תימני בחוואיג'</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Yemenite_vegetable_soup.jpg" rel="noopener">stu_spivack</a></td>
+  <td>CC BY-SA 2.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מרק עצמות תימני</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Yemenite_beef_leg_soup.jpg" rel="noopener">Eli Shany</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -462,10 +1522,22 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>מרק שעועית ופסטה</td>
+  <td><a href="https://unsplash.com/photos/90Z4qIxWc8Y" rel="noopener">Victoria Shes</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
   <td>מרק שעועית לבנה עם בשר</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Collard_Greens_and_White_Bean_Soup.jpg" rel="noopener">Thriving Vegetarian</a></td>
   <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
   <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>מרק תפוחי אדמה עשיר</td>
+  <td><a href="https://unsplash.com/photos/K-JgWmP_82k" rel="noopener">Julia Kicova</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
 </tr>
 <tr>
   <td>משוויה — סלט פלפלים צלויים תוניסאי</td>
@@ -474,8 +1546,38 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>נאן נוחודי פרסי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Shirini-e_Nokhodchi_close_150313_AW.jpg" rel="noopener">Alice Wiegand</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>נון בוכרי — לחם שטוח בשומשום</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Uzbek_bread,_obi_non,_lepyoshka.jpg" rel="noopener">Benjamin Goetzinger</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
   <td>ניוקי בחמאה ומרווה</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Sweet_potato_gnocchi_with_maple_sage_brown_butter_(4285979923).jpg" rel="noopener">Joy</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>ניוקי ברוטב עגבניות ושמנת</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Tarantella_(67)_(6941144050).jpg" rel="noopener">Carlos Lopes</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>נמורה סולת בסירופ</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Revane.jpg" rel="noopener">Biser Todorov</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>נתחי פרגיות בזיגוג מתקתק באייר פרייר</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Sesame_chicken_wth_broccoli.jpg" rel="noopener">Paul Keller</a></td>
   <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
   <td>Wikimedia Commons</td>
 </tr>
@@ -492,6 +1594,24 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>סופלה שוקולד צ'יפס חם</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Chocolate_souffle_at_Troquet.jpg" rel="noopener">Dale Cruse</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>סושי בייק</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Salmon_and_Crab_Sushi_Bake.jpg" rel="noopener">TechnoKittyCat</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>סושיריטו סלמון ואבוקדו</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Sushirrito._Burrito_sized_sushi_rolls._Supersize_me_ethnic_style_-_5465986273.jpg" rel="noopener">jenny8lee</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
   <td>סחוג תימני ביתי</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Zhug%2C_Skhug.jpg" rel="noopener">Mushki Brichta</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
@@ -504,6 +1624,12 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>סטה קמבינג - שיפודי כבש</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Sate_kambing_dan_nasi.jpg" rel="noopener">Orangescale Studio from Jogjakarta, Indonesia</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
   <td>סיגרים מרוקאים במילוי בשר</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Moroccan_Cigars_filled_with_milk-fed_veal_offal.jpg" rel="noopener">Tzahy Lerner</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
@@ -513,6 +1639,36 @@ footer {
   <td>סלונה — דג ברוטב עגבניות חמוץ-מתוק</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Baked_Fish_with_Tomato_Sauce_with_Lemon_Slices.jpg" rel="noopener">Peachyeung316</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>סלט אבטיח ופטה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Watermelon_Vegan_Feta_Salad_(10695235746).jpg" rel="noopener">Stephanie from Austin TX</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>סלט אבטיח מרענן עם מלח גס</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Watermelon_with_Salt.jpg" rel="noopener">Gaurav Dhwaj Khadka</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>סלט אבטיח מרענן עם רוטב חריף וליים</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:WaterMelonSnack.JPG" rel="noopener">Imaculate</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>סלט אבטיח, פטה ופלפל שחור גרוס</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Watermelon_Vegan_Feta_Salad_(10695235746).jpg" rel="noopener">Stephanie from Austin TX</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>סלט אוליביה — סלט תפוחי אדמה, ביצים ואפונה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:2023_Sa%C5%82atka_jarzynowa_(1).jpg" rel="noopener">Jacek Halicki</a></td>
+  <td>CC BY-SA 4.0</td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -540,9 +1696,111 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>סלט חצילים רומני צלוי על האש</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Baba_Ghanoush.jpg" rel="noopener">Basel15 at English Wikipedia</a></td>
+  <td>Public domain</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>סלט טונה ואבוקדו בכוסות חסה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Avocado_and_tuna_salad_(9902653876).jpg" rel="noopener">Luca Nebuloni from Milan, Italy</a></td>
+  <td>CC BY 2.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>סלט כרוב סגול ותפוחים לשולחן גדול</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Apples,_Cabbage_and_Radish_Salad_(8493359771).jpg" rel="noopener">Cajsa Lilliehook from Portland</a></td>
+  <td>CC BY-SA 2.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>סלט מלפפונים ויראלי בקופסה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Smacked_cucumber_salad,_Dan_dan_dressing,_chilli_oil_-_Bonsai_Plant_Kitchen_2024-07-30.jpg" rel="noopener">Andy Li</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>סלט סלק מרוקאי בכמון</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Moroccan_beet_salad.jpg" rel="noopener">HaJunkiyada</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>סלט עוף בקארי וצימוקים</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Boar%27s_Head_curry_chicken_salad_detail.jpg" rel="noopener">Thomson200</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>סלט קוובוי קוויאר</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%83%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%B8_%D0%BA%D0%B0%D0%B2%D0%B8%D1%98%D0%B0%D1%80.jpg" rel="noopener">Deodora333</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>סלט קוסקוס פרלי וירקות לשבת</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Warm_winter_salad_(5171666531).jpg" rel="noopener">Karen and Brad Emerson</a></td>
+  <td>CC BY 2.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>סלט שירזי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:%D8%B3%D8%A7%D9%84%D8%A7%D8%AF_%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2%DB%8C.jpg" rel="noopener">Mohsenmosayebnejad</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>סלט תירס פריך (צ'אט)</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Cheesy_Corn_Chaat_a_5_minute_recipe_-_Gujarat_-_SHAILI_012.jpg" rel="noopener">Shaili Sharma</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>סלמון בדבש ושום מהיר</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Oven-baked_teriyaki_salmon_with_vegetables.jpg" rel="noopener">HaJunkiyada</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>סלמון בתנור בחמאת שום ולימון</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Herb_baked_salmon.jpg" rel="noopener">Shark2025</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
   <td>סלמון ותפוחי אדמה בתבנית אחת</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Grilled_Salmon_(15950616571).jpg" rel="noopener">Prayitno</a></td>
   <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>סלתה - תבשיל בשר תימני</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Saltah.jpg" rel="noopener">Rania al-Bahara</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>סמבוסה בוכרית בשר ובצל</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Uzbek_samsa_in_Vienna,_Austria.jpg" rel="noopener">Nurken</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>סמבוסק גבינה כורדי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Sambusak_filled_with_bulgarit_cheese_and_pesto,_covered_with_za%27atar.jpg" rel="noopener">Maor X</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>סמבוסק חומוס עיראקי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Samosa_with_sweet_chutney.jpg" rel="noopener">Swathi sri srinivasa raghavan</a></td>
+  <td>CC0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>סנגריה אדומה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Sangria_001.jpg" rel="noopener">Arnaud 25</a></td>
+  <td>CC BY-SA 3.0</td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -552,9 +1810,87 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>ספגטי ירוק מקסיקני</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Green_spaghetti_or_espaghetti_verde_or_espagueti_verde.jpg" rel="noopener">Valereee</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>ספגטי מלוכלך</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Spaghetti_Bolognese_with_vegetables.jpg" rel="noopener">HaJunkiyada</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>ספייס באג אירי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Spice_Bag.jpg" rel="noopener">Sean Zissou</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>ספנג' מרוקאי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Sfenj_sprinkled_with_sugar_and_served_on_a_plate.jpg" rel="noopener">Maor X</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>ספנקופיטה — פשטידת תרד וגבינות ביוונית</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Spanakopita.jpg" rel="noopener">Alpha</a></td>
+  <td>CC BY-SA 2.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>סרדינים צרובים עם שום ולימון</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Couscous_osbanes_de_sardines.jpg" rel="noopener">DrRachT</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>עוגות נקודות</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Devils-Food-Birthday-Cake.jpg" rel="noopener">Caroline's Cakes</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
   <td>עוגיות קוקוס</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Coconut_Macaroons_(5940136052).jpg" rel="noopener">NGI197</a></td>
   <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>עוגיות רד ולווט</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Biskut_red_velvet_(Red_velvet_cookie)_20230425_083532.jpg" rel="noopener">Wiki Farazi</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>עוגיות שומשום כורדיות</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Barazeq.jpg" rel="noopener">El Mono Español</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>עוגיות שוקולד צ'יפס חמאה חומה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Browned_butter_chocolate_chip_cookies_(7133349441).jpg" rel="noopener">Rebecca Siegel</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>עוגיות שוקולד צ'יפס מושלמות</td>
+  <td><a href="https://unsplash.com/photos/4Mh3AjljekQ" rel="noopener">Girl with red hat</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>עוגיות שוקולד צ'יפס מחומוס</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Shirini-e_Nokhodchi_close_150313_AW.jpg" rel="noopener">Alice Wiegand</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>עוגיית טירמיסו</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:The_Milk_Shed_Tiramisu_Cookie_-_The_Flour_Pot_Bakery_2025-09-22.jpg" rel="noopener">Andy Li</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -564,9 +1900,105 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
-  <td>עוגת שוקולד ללא קמח</td>
-  <td><a href="https://commons.wikimedia.org/wiki/File:Flourless_chocolate_cake_picture.JPG" rel="noopener">Nithyasrm</a></td>
+  <td>עוגת ג'ליקט מעוצבת</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Rabbit_cake_in_bakery.jpg" rel="noopener">Geoffreyrabbit</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>עוגת גבינה אובה סגולה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Ube_halaya,_Filipino_dessert.jpg" rel="noopener">Lokalpedia</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>עוגת גבינה אפויה אשכנזית לשבועות</td>
+  <td><a href="https://unsplash.com/photos/z35wEXJ8kvA" rel="noopener">mahyar mirghasemi</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>עוגת גבינה באסקית שרופה</td>
+  <td><a href="https://unsplash.com/photos/Qv86wgHErmc" rel="noopener">Luna Hu</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>עוגת גבינה בקלאווה ויראלית</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Baklava_cheesecake.jpg" rel="noopener">AlphaBeta135</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>עוגת גבינה יפנית רוטטת</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Souffl%C3%A9-style_cheesecake_001.jpg" rel="noopener">Ocdp</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>עוגת גבינה שוקולד דובאי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Pistachio_Basque_Cheesecake.jpg" rel="noopener">さえぼー</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>עוגת דוט וניל ושוקולד</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Homemade_Confetti_Cake.jpg" rel="noopener">Ich</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>עוגת יוגורט ולימון בלי מיקסר</td>
+  <td><a href="https://unsplash.com/photos/Rhos_ejdrcM" rel="noopener">The Design Lady</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>עוגת יוגורט יווני ושוקולד לבן</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:White_chocolate_cheesecake_(20268922222).jpg" rel="noopener">terri_bateman</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>עוגת לבה שוקולד אישית</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Vegan_Flourless_Swiss_Chocolate_Molten_Lava_Cake_(4865230778).jpg" rel="noopener">Vegan Feast Catering</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>עוגת מוס שוקולד ולוטוס ללא אפייה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Mousse_cake.jpg" rel="noopener">Heizco</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>עוגת נקודות אישית</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Mini_Cake_in_Cebu.jpg" rel="noopener">Bim24</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>עוגת ספל שוקולד חמה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Lava_cakes_-_chocolate_foundant_(KETO,_LCHF,_Low_Carb,_Gluten_free,_FIT)_-_52774947165.jpg" rel="noopener">Ewelina Podrez-Siama</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>עוגת שוקולד וסלק</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Gunmakers,_Clerkenwell,_London_(6504851751).jpg" rel="noopener">Ewan Munro from London, UK</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>עוגת שוקולד ללא קמח</td>
+  <td><a href="https://unsplash.com/photos/Ak4XaExjT2s" rel="noopener">Pranjall Kumar</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>עוגת שוקולד עם לב נוזלי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Molten_Chocolate_Cake_with_Ice_Cream.jpg" rel="noopener">Ceeseven</a></td>
+  <td>CC BY-SA 4.0</td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -576,9 +2008,123 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>עוגת שיבולת שועל אישית בתנור</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Baked_oatmeal.JPG" rel="noopener">Pete unseth</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>עוגת שמרים קלועה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Hefezopf.JPG" rel="noopener">Solkawage</a></td>
+  <td>CC BY-SA 3.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>עוגת תפוחים וקינמון בתבנית גדולה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Apple_cake_with_vanilla_ice_cream_2.jpg" rel="noopener">W.carter</a></td>
+  <td>CC0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>עוף ברוטב סאטן מהיר</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Sate_Ayam_Panggang.jpg" rel="noopener">Meandkancil2020</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>עוף בתנור בתבנית ענקית עם בטטה וזיתים</td>
+  <td><a href="https://unsplash.com/photos/HB0IbmJyyI8" rel="noopener">Branimir Petakov</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>עוף מטוגן קוריאני</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Korean_fried_chicken_3_banban.jpg" rel="noopener">happy o'ne</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0/kr/deed.en" rel="noopener">CC BY 2.0 kr</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>עוף ממולא באורז ובשר</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Roasted_Chicken_with_Rice_Stuffing.jpg" rel="noopener">Narek75</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>עלי גפן ממולאים (יאפראח) 🍇</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Yaprak_sarma,_Kayseri_style.jpg" rel="noopener">E4024</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פאי תפוחים עם גבינת צ'דר</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Mmm...cheddar_cheese_and_apple_pie_(5286947972).jpg" rel="noopener">jeffreyw</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פאני פורי - כדורי הפתעה פריכים</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Crispy_Pani_Puri.jpg" rel="noopener">Teena Sometimes</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
   <td>פבלובה עם קרם לימון ופירות</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Pavlova_dessert.JPG" rel="noopener">Hazel Fowler</a></td>
   <td>Public domain</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פודינג חלבון שוקולד וצ'יה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Protein_pudding_at_home_in_January_2025.jpg" rel="noopener">JIP</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פודינג פרוטאין שוקולד ויוגורט</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Protein_pudding_at_home_in_January_2025.jpg" rel="noopener">JIP</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פודינג צ'יה טירמיסו</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Chia_Pudding.jpg" rel="noopener">Gogerr</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פוסרט לימון קלאסי בתוך קליפה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Lemon_posset-3.jpg" rel="noopener">jules</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פופקורן לוהט ברוטב צ'ילי וחמאה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Guinea_pig,_Trappey%27s_Hot_Sauce_and_Popcorn.jpg" rel="noopener">DracoEssentialis</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/3.0" rel="noopener">CC BY 3.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פופקורן מקורמל עם גבינת שמנת</td>
+  <td><a href="https://unsplash.com/photos/JZfPQTc7ais" rel="noopener">Robert Anasch</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>פחלי תרד ואגוזים</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Pkhali_3.jpg" rel="noopener">Krista</a></td>
+  <td>CC BY 2.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פיזוקי שוקולד צ'יפס במחבת</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Chocolate_Chip_Cookie_Cake.jpg" rel="noopener">روتانا</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פילה סלמון בציפוי טחינה ולימון</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Grilled_salmon_with_tahini_salad_and_cherry_tomatoes.jpg" rel="noopener">HaJunkiyada</a></td>
+  <td>CC BY-SA 4.0</td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -589,8 +2135,50 @@ footer {
 </tr>
 <tr>
   <td>פיצה בגט</td>
-  <td><a href="https://commons.wikimedia.org/wiki/File:Homemade_French_Bread_Pizza.jpg" rel="noopener">Robert Loescher</a></td>
-  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td><a href="https://unsplash.com/photos/y7QUhWgXghc" rel="noopener">Joanna Stołowicz</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>פיצה דונר עוף</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Munchy_Box.jpg" rel="noopener">k3b4b</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פיצה טורטיה במחבת</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Homemade_tortilla_pizza.jpg" rel="noopener">HaJunkiyada</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פיצה מרגריטה עם דבש חריף</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Azzip_Pizza_-_November_2023_-_Sarah_Stierch_09.jpg" rel="noopener">Missvain</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פיצה עם דבש</td>
+  <td><a href="https://unsplash.com/photos/xIqVfW8XUt4" rel="noopener">David Foodphototasty</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>פיתה דרוזית עם לבנה וזעתר</td>
+  <td><a href="https://unsplash.com/photos/Nt_wnMl7Siw" rel="noopener">Dipesh Gurav</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>פלאפל ביתי ירוק ופריך</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Falafel_1.JPG" rel="noopener">Miansari66</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פלאפל ירושלמי פריך</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Falafel_balls.jpg" rel="noopener">yummyporky</a></td>
+  <td>CC BY 2.0</td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -600,8 +2188,92 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>פלמני ביתיים במרק או בחמאה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Pelmeni_Russian.jpg" rel="noopener">Eugene Kim @ Flickr</a></td>
+  <td>CC BY 2.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פלצ'ינטה הונגרית — קרפ ממולא אגוזים וריבה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Palatschinke.jpg" rel="noopener">Karl Gruber</a></td>
+  <td>Public domain</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פלצ'ינטה רומנית — פשטידת גבינה בבצק דק</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Pl%C4%83cinta_podana_w_restauracji.jpg" rel="noopener">Stuhrchacz</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פסוליה בשר עיראקית</td>
+  <td><a href="https://unsplash.com/photos/kwJhh14nUcs" rel="noopener">Artur Kornakov</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>פסטה אפויה עם רוטב עגבניות ומוצרלה</td>
+  <td><a href="https://unsplash.com/photos/CMsycuFmx4Y" rel="noopener">Hybrid Storytellers</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>פסטה בסיר אורז עם גבינת שמנת</td>
+  <td><a href="https://unsplash.com/photos/aeESmmFKH0M" rel="noopener">Pixzolo Photography</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>פסטה בסיר אחד עם עגבניות ותירס</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:One_Pot_Pasta_(23029326055).jpg" rel="noopener">Mike Kniec from Manchester, UK</a></td>
+  <td>CC BY 2.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פסטה וודקה של ג'יג'י חדיד</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Penne_alla_Vodka.jpg" rel="noopener">Joy</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פסטה טורקית עם יוגורט ובשר</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Pasta_dishes_of_Turkey.jpg" rel="noopener">E4024</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פסטה לימון וריקוטה</td>
+  <td><a href="https://unsplash.com/photos/iNn8XqpF9T4" rel="noopener">Kelsey Curtis</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>פסטה עגבניות מעוכות ב-20 דקות</td>
+  <td><a href="https://unsplash.com/photos/gyt0s3wR1YM" rel="noopener">Pratik Gupta</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
   <td>פסטה פסטו בזיליקום ושקדים</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Pasta_pesto%2C_homemade.png" rel="noopener">Matt (a friend of my girlfriend)</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פסטה פסטו ועגבניות שרי צרובות</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Pesto_Pasta_(Unsplash).jpg" rel="noopener">Eaters Collective eaterscollective</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פסטל בשר — פשטידונים מטוגנים ספרדיים</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Pasteles_de_picadillo.jpg" rel="noopener">Mima</a></td>
+  <td>CC BY 2.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פסטל דה נאטה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Funchal_(Madeira,_Portugal),_Rua_Dr._Fern%C3%A3o_de_Ornelas,_Nata_7_-_Fern%C3%A3o_Ornelas_--_2025_--_1205.jpg" rel="noopener">Dietmar Rabich</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
   <td>Wikimedia Commons</td>
 </tr>
@@ -612,20 +2284,128 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
-  <td>פשטידת ברוקולי</td>
-  <td><a href="https://commons.wikimedia.org/wiki/File:Broccoli_Quiche_(10508450915).jpg" rel="noopener">Michele Frazier from USA</a></td>
-  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>פפריקש עוף כשר בלי שמנת</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Paprikahuhn.jpg" rel="noopener">Kobako</a></td>
+  <td>CC BY-SA 2.5</td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>פרגיות בתנור עם קישואים וזעתר</td>
+  <td><a href="https://unsplash.com/photos/5ld94xhya9g" rel="noopener">Denis Agati</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>פריקסה תוניסאית — כריך מטוגן עם טונה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Fricassé,_Tunisie,_19_mars_2020.jpg" rel="noopener">Habib M'henni</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פשטידת בטטה ותירס</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Cheesy_Bean_and_Corn_Casserole.jpg" rel="noopener">Robert Loescher</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פשטידת ברוקולי</td>
+  <td><a href="https://unsplash.com/photos/pOmS_xaLoQ8" rel="noopener">Crazy Cake</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
   <td>פשטידת קישואים</td>
-  <td><a href="https://commons.wikimedia.org/wiki/File:Squash_%26_Roasted_Poblano_Quiche_Whole_(8104790878).jpg" rel="noopener">Michele Frazier from USA</a></td>
-  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td><a href="https://unsplash.com/photos/Jw4rKiZFiSM" rel="noopener">Timothy Muza</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>פשטידת קישואים ופטה ללא קמח</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:08006_Zucchini-Kuchen,_Sanok_2011.JPG" rel="noopener">Silar</a></td>
+  <td>CC BY-SA 3.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>פתאיר תרד</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:T%C3%A6rte_med_spinat_og_gedeost_(5155634302).jpg" rel="noopener">cyclonebill from Copenhagen, Denmark</a></td>
+  <td>CC BY-SA 2.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>צ'אט תירס פריך הודי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Cheesy_Corn_Chaat_a_5_minute_recipe_-_Gujarat_-_SHAILI_012.jpg" rel="noopener">Shaili Sharma</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>צ'אט תירס קריספי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Cheesy_Corn_Chaat_a_5_minute_recipe_-_Gujarat_-_SHAILI_012.jpg" rel="noopener">Shaili Sharma</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>צ'אי מסאלה עם קצפת גבינה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Homemade_Chai_Latte_with_Almond_milk_-_Moksha_2025-08-01.jpg" rel="noopener">Andy Li</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
   <td>צ׳ולנט אשכנזי עם קישקע</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Cholent_with_egg.jpg" rel="noopener">Newmila</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>צ'ורוס ספרדי עם רוטב שוקולד</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Churros_with_dark_chocolate_dip.jpg" rel="noopener">Tim Lucas from Sydney, Australia</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>צ'ורוס ספרדי עם שוקולד</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Churros_en_vasos_en_Londres_-_A_Taste_of_Spain.jpg" rel="noopener">Garry Knight from London, England</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>צ'יזקייק אובה סגולה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Ube_Cheesecake.jpg" rel="noopener">Rachael Ludwick</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>צ'ילי שעועית אדומה ואורז</td>
+  <td><a href="https://unsplash.com/photos/IGK5-fdaf-4" rel="noopener">Abdelrahman Muhammed</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>צ'יפס ביתי קריספי עם גלידת וניל</td>
+  <td><a href="https://unsplash.com/photos/vFn49E_OpIs" rel="noopener">Joshua Soliz</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>צ'יפס לוהט עם גלידת וניל</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:French_fries_and_halo-halo.jpg" rel="noopener">Aerous</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>צ'יפס מפנק בתוספות בסגנון מקסיקני</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Vegan_BBQ_Boss_Loaded_Waffle_Fries_-_Brewhouse_%26_Kitchen,_Worthing_2026-06-08.jpg" rel="noopener">Andy Li</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>צ'יפס קריספי באייר פרייר</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:French_fries_cooked_in_an_air_fryer_(close-up).jpg" rel="noopener">Horacio Cambeiro</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>צ'יקן אינסל פיליפיני</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Chicken_inasal_(Philippines).jpg" rel="noopener">Obsidian Soul</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
   <td>Wikimedia Commons</td>
 </tr>
@@ -642,9 +2422,57 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>צלי בקר ביין אדום</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Boeuf_Bourguignon_2022.jpg" rel="noopener">ZhengZhou</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
   <td>צלעות טלה בקרום פיסטוקים</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Rack_of_lamb_cutlets_dinner_at_Black_Horse_Inn%2C_West_Sussex%2C_England.jpg" rel="noopener">Acabashi</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>צלעות תירס מקסיקניות</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Corn_ribs,_Wagamama_Battersea_Power_Station,_2026-04-19.jpg" rel="noopener">eebAMDG</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קארי עוף קוצ'ין עם חלב קוקוס</td>
+  <td><a href="https://unsplash.com/photos/Xnb826JWdDI" rel="noopener">Sushmita Chatterjee</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>קאריוורסט ברלינאי כשר</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Curryking-4612.jpg" rel="noopener">Superbass</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קבב כראז — קציצות בקר ברוטב דובדבנים חמוצים</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Kebabconcereza.jpg" rel="noopener">El Mono Español</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קבב עיראקי בשיפוד</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Iraqi_Kebab.jpg" rel="noopener">Abdulsalam Al Dabbagh</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קבב קוביידה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Kabab1.jpg" rel="noopener">User:همان</a></td>
+  <td>CC BY-SA 3.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קדרת עוף ותפוחי אדמה בחוואיג'</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:02023_0166_Roasted_Chicken_and_Potatoes_with_fried_Beets.jpg" rel="noopener">Silar</a></td>
+  <td>CC BY-SA 4.0</td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -660,9 +2488,45 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>קובה סולת במרק ירקות</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Kubbeh_Soup.jpg" rel="noopener">HaJunkiyada</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קובה סלק עיראקי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Red_Kubbeh_soup_with_pita,_pickled_cucumbers_and_hummus.jpg" rel="noopener">Maor X</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קובנה תימנית</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Kubaneh_bread.jpg" rel="noopener">Davidbena</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קוגל בטטה וגזר בתבנית גדולה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Carrot_casserole.jpg" rel="noopener">Tiia Monto</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
   <td>קוגל תפוחי אדמה</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Potato_kugel.jpg" rel="noopener">Rebecca Siegel</a></td>
   <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קוסקוס עם חומוס וירקות בסיר אחד</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Algerian_Couscous_with_Vegetables.jpg" rel="noopener">HaJunkiyada</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קוסקוס תוניסאי עם דג חריף</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Couscous_aux_poissons,_Tunisie,_22_juin_2019.jpg" rel="noopener">Habib M'henni</a></td>
+  <td>CC BY 4.0</td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -672,9 +2536,39 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>קופתה בטחינה</td>
+  <td><a href="https://unsplash.com/photos/MlcewVImrOM" rel="noopener">Rodrigo Rodrigues</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
   <td>קוקו סבזי — פריטטת עשבים פרסית</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Tortilla_espa%C3%B1ola_kuku_sabzi_hybrid.jpg" rel="noopener">Jarrod Baniqued</a></td>
   <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קוקו סיב זמיני - פשטידת תפוחי אדמה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Kuku_sibzamini.jpg" rel="noopener">Mazafard</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קורן דוג קוריאני עם מוצרלה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Korean_corn_dog_%26_fried_dumplings_-_KOGI_to-go_Korean_kitchen.jpg" rel="noopener">Andy Li</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קימבאפ בקר קוריאני</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Gimbap_(pixabay).jpg" rel="noopener">changupn</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קיפתדס — קציצות בקר יווניות בתנור</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Kofta_Curry_(cropped).JPG" rel="noopener">Miansari66</a></td>
+  <td>CC0</td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -684,10 +2578,82 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>קישואים ממולאים בשר ואורז</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Stuffed_squash_2025_JORDAN_(2).jpg" rel="noopener">Justwiki</a></td>
+  <td>CC BY 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קניש תפוחי אדמה בתנור</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Knish_with_potato.jpg" rel="noopener">UeArtemis</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קסדיות עוף וגבינה מהירות</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Chicken_quesadilla_1.jpg" rel="noopener">Skylark g</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קערות פחיטה עוף מהירות</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Chicken_Fajita.JPG" rel="noopener">Miansari66</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קערת אורז וסלמון של טיקטוק</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Rice_bowl_topped_with_salmon_and_salmon_egg_(14904439935).jpg" rel="noopener">pelican from Tokyo, Japan</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קערת בקר ואורז בסגנון קוריאני</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Korean_Beef_Bulgogi_Rice_Bowl_(34817154336).jpg" rel="noopener">A Healthier Michigan from Detroit, United States</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קערת מרק בקר</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Gom_Tang,_Korean_Food_(Beef_Broth_Soup).jpg" rel="noopener">Jo Hanshin</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קערת קארי קריבי וקוקוס</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Coconut_curry_chicken_(17609526231).jpg" rel="noopener">jeffreyw</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קפה לאטה בטעמי מאפה פטל</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Vegan_raspberry_swirls_-_Flint_Owl_Bakery.jpg" rel="noopener">Andy Li</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קפה תימני בג'ינג'ר והל</td>
+  <td><a href="https://unsplash.com/photos/dgmaFq0dorU" rel="noopener">Ebru Doğan</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
   <td>קציצות דגים ברוטב עגבניות</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Moroccan_style_fish_balls_for_Shabbat.jpg" rel="noopener">HaJunkiyada</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
   <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קציצות הודו וירקות ברוטב עגבניות</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Keto_Chicken_Meatballs.png" rel="noopener">Carmelfak</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קציצות טונה ותפוחי אדמה בתנור</td>
+  <td><a href="https://unsplash.com/photos/HMGaDUg81WQ" rel="noopener">Carlos Perales</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
 </tr>
 <tr>
   <td>קרואסון ביתי</td>
@@ -696,9 +2662,39 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>קרואסון שטוח ומקורמל</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Almond_Croissant_and_Flat_White_-_Olea_Grove_2026-08-11.jpg" rel="noopener">Andy Li</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קרופל קלאסי עם סירופ מייפל</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Croffle_1.jpg" rel="noopener">Scudsvlad</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קרוקי - קרואסון במילוי בצק עוגיות</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Crookie_in_finnish_supermarket.jpg" rel="noopener">Apinanaivot</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קרם אורז עשיר בחלבון</td>
+  <td><a href="https://unsplash.com/photos/VeRTm8WMTNM" rel="noopener">Wil Carranza</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
   <td>קרמבו ביתי</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Krembo.JPG" rel="noopener">Zivya</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>קרנייריק — חצילים ממולאים בשר</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Karn%C4%B1yar%C4%B1k_-_Lunch_at_Yanyali_Fehmi_Lokantasi_(6421044715).jpg" rel="noopener">William Neuheisel from DC, US</a></td>
+  <td>CC BY 2.0</td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -714,15 +2710,81 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>קרקר צ'דר וחמאת בוטנים חריפה</td>
+  <td><a href="https://unsplash.com/photos/tKZtxleBa14" rel="noopener">David Kirchner</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>קרקרים ביתיים עם זעתר ושומשום</td>
+  <td><a href="https://unsplash.com/photos/brown-biscuits-on-white-ceramic-plate-ogoLAJboB6o" rel="noopener">Bohdan Stocek</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>ראמן גבינתי מהיר</td>
+  <td><a href="https://unsplash.com/photos/I51a7Yy7mQA" rel="noopener">Joshua Ryder</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>ראפ עוף סזהאר קצוץ</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Wegmans_Chicken_Caesar_Wheat_Wrap.jpeg" rel="noopener">Dough4872</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
   <td>רוגלך שוקולד</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Freshly_baked_chocolate_rugelach.jpg" rel="noopener">Maor X</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>רול טורטיה חומוס ופלפל קלוי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Falafel_%26_Hummus_Wrap_-_Lavash_2024-08-19.jpg" rel="noopener">Andy Li</a></td>
+  <td>CC0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>רולים נייר אורז הפוכים וקריספיים</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Ch%E1%BA%A3_gi%C3%B2_(Vietnamese_Spring_Rolls)_-_01.jpg" rel="noopener">Satdeep Gill</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>ריגטוני פטריות ונקניק מעושן בסיר אחד</td>
+  <td><a href="https://unsplash.com/photos/l7jEWbVOJhg" rel="noopener">gabbiistudios</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
   <td>ריזוטו זעפרן מילאנזה</td>
-  <td><a href="https://commons.wikimedia.org/wiki/File:Risotto_alla_Milanese.JPG" rel="noopener">Number55</a></td>
+  <td><a href="https://unsplash.com/photos/6DXfs2sl5pQ" rel="noopener">Imad 786</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>רצועות הודו מעושן בציפוי שוקולד מריר ומלח אטלנטי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:ChocolateCoveredBaconStick.jpg" rel="noopener">Jonathunder</a></td>
   <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>שבלי קינמון בשמנת מתוקה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Homemade_Cinnamon_rolls_01.jpg" rel="noopener">Pannet</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>שובה — הרינג בפרווה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Sea_under_a_coat---layer_salad.jpg" rel="noopener">Alex Ex</a></td>
+  <td>CC BY-SA 3.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>שווארמה הודו ופרגית ביתית</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Shawarma-sandwich-01.jpg" rel="noopener">Vera Yu and David Li</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -732,9 +2794,51 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>שווארמה פרגיות ביתית על המחבת</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Shawarma-sandwich-01.jpg" rel="noopener">Vera Yu and David Li</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
   <td>שוק הודו בבישול ארוך</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Turkey_drumstick_dish.jpg" rel="noopener">U.S. Air Force photo/Airman 1st Class Katrina Heikkinen</a></td>
   <td>Public domain</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>שוקולד דובאי פיסטוק</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Food_Dubai_chocolate_003_(54517970045).jpg" rel="noopener">Jan Helebrant</a></td>
+  <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>שוקיים בפפריקה ושום בתנור לקופסה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Barbecued_chicken_drumsticks-02.jpg" rel="noopener">Diana from Pennsylvania USA</a></td>
+  <td>CC BY 2.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>שורבה לובית — מרק בשר חריף עם פסטה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Libyan%27s_hasa_(soup).jpg" rel="noopener">NAWARAH ALI FARAJ</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>שיבולת שועל מקושקשת עם בננה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Banana_oatmeal.jpg" rel="noopener">Shisma</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>שיפודי סאטה עוף ברוטב בוטנים</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Sate_Ayam_Panggang.jpg" rel="noopener">Meandkancil2020</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>שירו וואט — תבשיל קמח חומוס אתיופי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Ethiopian_Shiro_(11354785095).jpg" rel="noopener">David Stanley from Nanaimo, Canada</a></td>
+  <td>CC BY 2.0</td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -744,9 +2848,21 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>שישברק כשר בטחינה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Chuchvara3.jpg" rel="noopener">Elena777 ; cropped by Off-shell</a></td>
+  <td>CC BY 3.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
   <td>שניצלונים בציפוי קורנפלקס בתנור</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Baked_Chicken_Tenders_with_Sweet_and_Sour_Sauce.jpg" rel="noopener">TheCulinaryGeek</a></td>
   <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>שעועית אפויה בטעם קרטיב אש</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Baked_beans_in_tomato_sauce.jpg" rel="noopener">Mk2010</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
@@ -756,14 +2872,92 @@ footer {
   <td>Wikimedia Commons</td>
 </tr>
 <tr>
+  <td>שקשוקה ירוקה במחבת אחת 🍳</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Green_Shakshuka.jpg" rel="noopener">HaJunkiyada</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>שקשוקה פטה, תרד וזעתר</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Smoky_Shakshouka_-_T_@_The_Dials_2024-12-17.jpg" rel="noopener">Andy Li</a></td>
+  <td>CC0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>שקשוקה תימנית</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Shakshuka_by_Calliopejen1.jpg" rel="noopener">Calliopejen1</a></td>
+  <td>CC BY-SA 3.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>תבשיל במיה בשר עיראקי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Du_bamia_avec_du_riz_en_f%C3%A9vrier_2022.jpg" rel="noopener">Benoît Prieur</a></td>
+  <td>CC0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>תבשיל חומוס ובשר כורדי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Nohut_yahni.jpg" rel="noopener">E4024</a></td>
+  <td>CC BY-SA 4.0</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
   <td>תבשיל חומוס ותרד</td>
   <td><a href="https://commons.wikimedia.org/wiki/File:Spinach-Chickpea_Curry_(3117324894).jpg" rel="noopener">Kari Sullivan from Austin, TX</a></td>
   <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>תבשיל עדשים אתיופי בברברה</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Addis-Abeba-Cuisine_%C3%A9thiopienne_(13).jpg" rel="noopener">Ji-Elle</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>תבשיל שעועית לבנה ותרד בשמן זית</td>
+  <td><a href="https://unsplash.com/photos/a-bowl-of-food--k7U_-Og15A" rel="noopener">Green And Great</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>תותים בבלסמי ופלפל שחור גרוס</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:FRAGOLA_Strawberry_with_cedar,_balsamic_vinegar_sauce_and_sesame_ice_cream.jpg" rel="noopener">Yanay Rosen</a></td>
+  <td>Public domain</td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>תותים בקרם בלסמי ופלפל שחור</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Panna_Cotta_with_Balsamic_Strawberries.jpg" rel="noopener">Alpha from Melbourne, Australia</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>תותים טריים בתיבול פלפל שחור ובלסמי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:StrawberrySaladBlackPepperPuddingMinus8Dandelion_(8311588623).jpg" rel="noopener">H. Alexander Talbot</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>תותים עם חומץ בלסמי</td>
+  <td><a href="https://unsplash.com/photos/sliced-strawberries-on-black-surface-_dAxZPN1wVs" rel="noopener">Mathias Reding</a></td>
+  <td><a href="https://unsplash.com/license" rel="noopener">Unsplash License</a></td>
+  <td>Unsplash</td>
+</tr>
+<tr>
+  <td>תפוחי אדמה אקורדיון קריספיים</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Spaghetti_with_Accordion_Potato_(6030946088).jpg" rel="noopener">Chloe Lim from Seoul, South Korea</a></td>
+  <td><a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></td>
+  <td>Wikimedia Commons</td>
+</tr>
+<tr>
+  <td>תפוחי אדמה דבש חריף בסגנון אסייתי</td>
+  <td><a href="https://commons.wikimedia.org/wiki/File:Honey_Chilli_Potatoes.JPG" rel="noopener">Svatsal</a></td>
+  <td><a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></td>
   <td>Wikimedia Commons</td>
 </tr></tbody>
   </table></div>
 </section>
 </main>
-<footer>עדכון אחרון: 8 באוקטובר 2026 · <a href="mailto:chefforu2026@gmail.com">chefforu2026@gmail.com</a></footer>
+<footer>דניאל סמוחה, העצמאות 69, פתח תקווה · עדכון אחרון: 25 בדצמבר 2026 · <a href="mailto:chefforu2026@gmail.com">chefforu2026@gmail.com</a></footer>
 </body>
 </html>
