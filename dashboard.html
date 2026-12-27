@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src https://tsyivjdhfjapmdpzmxzu.supabase.co; form-action 'none'; base-uri 'none'">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CHEF4U נתונים">
+<meta name="theme-color" content="#fbf8f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="dashboard-icon.png">
+<link rel="apple-touch-icon" href="dashboard-icon.png">
+<title>CHEF4U: הנתונים</title>
+<style>
+:root{color-scheme:light;--bg:#fbf8f4;--card:#fff;--line:#ece4da;--ink:#1f1b16;--soft:#6e665c;--mark:#b1430c;--track:#f3e9df;--good:#1a7f37;--warn:#9a5b00;--bad:#b42318}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#121212;--card:#1c1c1e;--line:#2f2f32;--ink:#f5f5f5;--soft:#a8a8a8;--mark:#ff8e53;--track:#2b2624;--good:#4ac26b;--warn:#e3a008;--bad:#ff7b72}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,"Segoe UI",Arial,sans-serif;padding-bottom:env(safe-area-inset-bottom)}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:16px}
+header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+h1{font-size:22px;margin:0;margin-inline-end:auto}
+h2{font-size:17px;margin:0}
+.btn{min-height:44px;padding:8px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);cursor:pointer}
+.btn.main{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:700;width:100%}
+.btn:disabled{opacity:.6;cursor:default}
+.soft{color:var(--soft);font-size:14px}
+.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
+.seg{display:flex;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+.seg button{min-height:44px;min-width:64px;padding:0 14px;border:0;background:none;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:700}
+.check{display:flex;gap:8px;align-items:center;min-height:44px;cursor:pointer}
+.check input{width:20px;height:20px;accent-color:var(--mark)}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(12,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;grid-column:span 12;min-width:0}
+.kpis{display:grid;gap:12px;grid-template-columns:repeat(2,1fr);grid-column:span 12}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.kpi b{display:block;font-size:32px;line-height:1.15;font-weight:700}
+.kpi span{display:block}.kpi small{font-size:18px;font-weight:600}
+@media (min-width:760px){.kpis{grid-template-columns:repeat(4,1fr)}.half{grid-column:span 6}}
+.head{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:8px}
+.link{background:none;border:0;color:var(--soft);text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:44px;padding:0 4px;font-size:14px}
+.plot{position:relative;direction:ltr}
+.plot svg{display:block;width:100%;height:190px;overflow:visible}
+.plot rect.hit{fill:transparent}
+.plot .on .mark{opacity:.72}
+.axis{fill:var(--soft);font-size:12px}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);border-radius:8px;padding:6px 10px;font-size:14px;white-space:nowrap;direction:rtl;top:0;transform:translateX(-50%)}
+.rows{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.rows .t{display:flex;justify-content:space-between;gap:12px}
+.rows .t span:last-child{white-space:nowrap}
+.track{height:8px;border-radius:4px;background:var(--track);margin-top:4px;overflow:hidden}
+.track i{display:block;height:100%;background:var(--mark);border-radius:4px 0 0 4px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:start;padding:9px 6px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:var(--soft);font-weight:600;font-size:14px}
+td.n{max-width:42vw;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:759px){.who td.n{max-width:30vw}.who th,.who td{padding-inline:4px;font-size:14px}.who th:last-child,.who td:last-child,.who th:nth-child(3){white-space:normal}}
+dl{display:grid;grid-template-columns:1fr auto;gap:8px 16px;margin:0}
+dd{margin:0;font-weight:700}
+.state{display:flex;gap:8px;align-items:baseline}
+.good b{color:var(--good)}.warn b{color:var(--warn)}.bad b{color:var(--bad)}
+.links{display:flex;gap:8px;flex-wrap:wrap}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none}
+#login{max-width:380px;margin:12vh auto 0}
+#login label{display:block;margin:14px 0 4px;font-weight:600}
+#login input{width:100%;min-height:48px;border:1px solid var(--soft);border-radius:12px;padding:0 14px;background:var(--card);direction:ltr;text-align:left}
+#login .btn{margin-top:18px}
+.msg{color:var(--bad);margin:12px 0 0}
+.col{display:grid;gap:12px;grid-column:span 12;align-content:start;min-width:0}
+@media (min-width:760px){.col.half{grid-column:span 6}}
+.jump{display:flex;gap:8px;overflow-x:auto;position:sticky;top:0;z-index:2;background:var(--bg);padding:8px 0;margin-bottom:8px}
+.jump a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;background:var(--track);color:var(--ink);text-decoration:none}
+[id^=s-]{scroll-margin-top:72px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:3px;margin-top:8px}
+code{display:block;font-size:13px;text-align:left;overflow-wrap:anywhere}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <form id="login" hidden>
+    <h1>הנתונים של CHEF4U</h1>
+    <p class="soft">נכנסים עם האימייל והסיסמה של האפליקציה. העמוד פתוח רק למנהלים.</p>
+    <label for="email">אימייל</label>
+    <input id="email" type="email" autocomplete="username" inputmode="email" autocapitalize="none" spellcheck="false" required>
+    <label for="pass">סיסמה</label>
+    <input id="pass" type="password" autocomplete="current-password" required>
+    <button class="btn main" id="go">כניסה</button>
+    <p class="msg" id="loginMsg" role="alert"></p>
+    <p class="soft">שכחתם סיסמה? מאפסים אותה במסך הכניסה של האפליקציה.</p>
+  </form>
+  <div id="board" hidden>
+    <header>
+      <h1>הנתונים של CHEF4U</h1>
+      <span class="soft" id="when" role="status"></span>
+      <button class="btn" id="reload">רענון</button>
+      <button class="btn" id="out">יציאה</button>
+    </header>
+    <div class="bar">
+      <div class="seg" role="group" aria-label="טווח ימים">
+        <button data-days="7">7 ימים</button><button data-days="30">30 יום</button><button data-days="90">90 יום</button>
+      </div>
+      <label class="check"><input type="checkbox" id="team"> כולל הצוות וחשבונות בדיקה</label>
+    </div>
+    <nav class="jump" aria-label="קפיצה לחלק בעמוד"><a href="#s-top">סיכום</a><a href="#s-users">משתמשים</a><a href="#s-use">שימוש</a><a href="#s-content">תוכן</a><a href="#s-store">חנות</a><a href="#s-care">תקלות ועלויות</a></nav>
+    <p class="msg" id="msg" role="alert"></p>
+    <div class="grid" id="grid"></div>
+  </div>
+</main>
+<script src="dashboard.js?v=1"></script>
+</body>
+</html>
