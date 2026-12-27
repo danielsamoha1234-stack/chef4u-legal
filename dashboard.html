@@ -60,7 +60,7 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{text-align:start;padding:9px 6px;border-bottom:1px solid var(--line);white-space:nowrap}
 th{color:var(--soft);font-weight:600;font-size:14px}
 td.n{max-width:42vw;overflow:hidden;text-overflow:ellipsis}
-@media (max-width:759px){.who td.n{max-width:30vw}.who th,.who td{padding-inline:4px;font-size:14px}.who th:last-child,.who td:last-child,.who th:nth-child(3){white-space:normal}}
+@media (max-width:759px){.who td.n{max-width:32vw;white-space:normal;overflow-wrap:anywhere}.who th,.who td{padding-inline:4px;font-size:14px}.who th:last-child,.who td:last-child,.who th:nth-child(3){white-space:normal}}
 dl{display:grid;grid-template-columns:1fr auto;gap:8px 16px;margin:0}
 dd{margin:0;font-weight:700}
 .state{display:flex;gap:8px;align-items:baseline}
@@ -75,7 +75,8 @@ dd{margin:0;font-weight:700}
 .col{display:grid;gap:12px;grid-column:span 12;align-content:start;min-width:0}
 @media (min-width:760px){.col.half{grid-column:span 6}}
 dl+.plot{margin-top:18px}
-.jump{display:flex;gap:8px;overflow-x:auto;position:sticky;top:0;z-index:2;background:var(--bg);padding:8px 0;margin-bottom:8px}
+.jump::-webkit-scrollbar{display:none}
+.jump{scrollbar-width:none;display:flex;gap:8px;overflow-x:auto;position:sticky;top:0;z-index:2;background:var(--bg);padding:8px 0;margin-bottom:8px}
 .jump a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;background:var(--track);color:var(--ink);text-decoration:none}
 [id^=s-]{scroll-margin-top:72px}
 summary{cursor:pointer;min-height:44px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:3px;margin-top:8px}
@@ -114,6 +115,6 @@ code{display:block;font-size:13px;text-align:left;overflow-wrap:anywhere}
     <div class="grid" id="grid"></div>
   </div>
 </main>
-<script src="dashboard.js?v=2"></script>
+<script src="dashboard.js?v=3"></script>
 </body>
 </html>

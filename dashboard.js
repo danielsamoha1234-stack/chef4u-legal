@@ -7,7 +7,7 @@ const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const num = (n) => Number(n || 0).toLocaleString('he-IL');
 const dayHe = (d) => { const [, m, x] = String(d).slice(0, 10).split('-'); return `${+x}.${+m}`; };
-const whenHe = (t) => (t ? new Date(t).toLocaleString('he-IL', { day: 'numeric', month: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Jerusalem' }) : 'עוד לא');
+const whenHe = (t) => (t ? new Date(t).toLocaleString('he-IL', { day: 'numeric', month: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Jerusalem' }).replace(',', '') : 'עוד לא');
 const people = (n) => (n === 1 ? 'משתמש אחד' : `${num(n)} משתמשים`);
 const AREA = { recipe: 'צפייה במתכון', discover: 'גלה', create: 'יצירה וייבוא מתכון', pantry: 'המזווה', nutrition: 'יועץ תזונה', saved: 'שמורים', game: 'המשחק', planner: 'לוח ארוחות', academy: 'האקדמיה', cooking: 'מצב בישול', chef: 'שיחה עם השף', community: 'קהילה', voice: 'פקודות קוליות', messages: 'הודעות' };
 const SIGNIN = { apple: 'אפל', google: 'גוגל', email: 'אימייל', facebook: 'פייסבוק' };
@@ -140,9 +140,9 @@ function draw(d) {
   ${card('מה דורש תשומת לב', `<ul class="rows">
     ${d.care.reports ? state('bad', '!', `${num(d.care.reports)} דיווחים מחכים לטיפול`) : state('good', '✓', 'אין דיווחים פתוחים')}
     ${d.care.waiting_posts ? state('warn', '!', `${num(d.care.waiting_posts)} פוסטים מחכים לבדיקה`) : state('good', '✓', 'אין פוסטים שמחכים לבדיקה')}
-    ${d.care.errors_week ? state('warn', '!', `${num(d.care.errors_week)} תקלות נרשמו אצל משתמשים ב-7 ימים (כולל הצוות)`) : state('good', '✓', 'אין תקלות ב-7 ימים')}
-    ${stale.length ? stale.map((c) => state('warn', '!', `מחירי ${CHAIN[c.chain] || esc(c.chain)}: ${c.prices ? `לא התעדכנו מאז ${dayHe(c.prices)}` : 'עוד לא נטענו'}`)).join('') : state('good', '✓', 'מחירי הרשתות מעודכנים')}
-    </ul>${d.errors.length ? `<details><summary>התקלות האחרונות (30 יום, כולל הצוות ובדיקות)</summary><ul class="rows">${d.errors.map((e) => `<li><code dir="ltr">${esc(e.text)}</code><span class="soft">${e.n === 1 ? 'פעם אחת' : `${num(e.n)} פעמים`}, לאחרונה ${whenHe(e.last)}</span></li>`).join('')}</ul></details>` : ''}`, 'half', '', 's-care')}
+    ${d.care.errors_week ? state('warn', '!', `${num(d.care.errors_week)} תקלות נרשמו באפליקציה ב-7 ימים (כולל הצוות)`) : state('good', '✓', 'אין תקלות ב-7 ימים')}
+    ${stale.length ? stale.map((c) => state('warn', '!', `מחירי ${CHAIN[c.chain] || esc(c.chain)}: ${c.prices ? `לא התעדכנו מאז ${dayHe(c.prices)}` : 'עוד לא נטענו'}${c.ok ? '' : ', כי האתר של הרשת לא עונה לשרת שלנו'}. באפליקציה מוצגת הערכה.`)).join('') : state('good', '✓', 'מחירי הרשתות מעודכנים')}
+    </ul>${d.errors.length ? `<details><summary>התקלות האחרונות (30 יום, כולל הצוות)</summary><ul class="rows">${d.errors.map((e) => `<li><code dir="ltr">${esc(e.text)}</code><span class="soft">${e.n === 1 ? 'פעם אחת' : `${num(e.n)} פעמים`}, לאחרונה ${whenHe(e.last)}</span></li>`).join('')}</ul></details>` : ''}`, 'half', '', 's-care')}
   ${card('בינה מלאכותית', `${list([[`קריאות ${range}`, num(d.ai.calls)], ['מתוכן של משתמשים', num(d.ai.by_people)], ['נכשלו', num(d.ai.failed)], ['עלות משוערת', `<span dir="ltr">$${Number(d.ai.usd).toFixed(2)}</span>`]])}
     <p class="soft">כולל הצוות והעבודות האוטומטיות.${d.ai.unpriced ? ` ${num(d.ai.unpriced)} קריאות למודלים שאין להם מחיר רשום לא נכללו בעלות.` : ''}</p>
     <ul class="rows">${d.ai_parts.map((a) => `<li><div class="t"><span>${AI[a.key] || esc(a.key)}</span><span>${num(a.calls)}</span></div><div class="track"><i style="width:${(a.calls / maxAi) * 100}%"></i></div></li>`).join('')}</ul>`, 'half')}
