@@ -1,4 +1,4 @@
-/* The numbers page. Signs in with a CHEF4U account and reads one function, admin_dashboard (migration 096), which answers admins only. */
+/* The numbers page. Signs in with a CHEF4U account and reads two functions, admin_dashboard and admin_store (migrations 096, 097), which answer admins only. */
 'use strict';
 const API = 'https://tsyivjdhfjapmdpzmxzu.supabase.co';
 const KEY = 'sb_publishable_4UP70K7tJGN1KO2QMvBJ6Q_fj00vVAm'; // public by design: the server decides who may read
@@ -55,7 +55,9 @@ async function load() {
   $('login').hidden = true; $('board').hidden = false; $('msg').textContent = ''; $('when').textContent = 'טוענים…';
   document.querySelectorAll('[data-days]').forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.days === days)));
   try {
-    const d = await post('/rest/v1/rpc/admin_dashboard', { p_days: days, p_with_team: team }, await token());
+    const t = await token();
+    const [d, shop] = await Promise.all([post('/rest/v1/rpc/admin_dashboard', { p_days: days, p_with_team: team }, t), post('/rest/v1/rpc/admin_store', {}, t).catch(() => null)]);
+    d.shop = shop;
     if (mine !== asked || !session) return;
     shown = d; redraw(); $('when').textContent = `עודכן ${whenHe(d.at)}`;
   } catch (err) {
@@ -87,9 +89,27 @@ function columns(rows, key, unit, first = 'יום', name = (r) => dayHe(r.day), 
 }
 const swap = '<button class="link" data-swap>כטבלה</button>';
 
+const LANDS = (() => { try { return new Intl.DisplayNames(['he'], { type: 'region' }); } catch { return null; } })();
+const land = (c) => { try { return (LANDS && LANDS.of(c)) || c; } catch { return c; } };
+/** Why the daily read from Apple did not work, in words. The keys are the notes store-downloads writes. */
+const SHOP_WHY = { key: 'אפל לא קיבלה את המפתח. בדקו את מספר המפתח ואת ה-Issuer ID', key_text: 'הטקסט של המפתח לא הודבק שלם', role: 'למפתח אין הרשאה לדוחות מכירות', vendor: 'אפל לא קיבלה את מספר הספק', mismatch: 'מספר הספק לא מתאים לאפליקציה', busy: 'אפל עמוסה, ננסה שוב מחר', apple: 'האתר של אפל לא ענה, ננסה שוב מחר' };
+function storeCard(d) {
+  const rows = d.shop ? d.shop.days : d.store, sync = d.shop && d.shop.sync, last = rows[rows.length - 1];
+  if (!last) return '<p class="soft">עוד לא נרשמו נתונים מהחנות.</p>';
+  const add = (k) => rows.reduce((s, r) => s + (r[k] || 0), 0), auto = rows.filter((r) => r.source === 'apple'), lands = {};
+  rows.forEach((r) => Object.entries(r.countries || {}).forEach(([c, n]) => { lands[c] = (lands[c] || 0) + n; }));
+  const top = Object.entries(lands).sort((a, b) => b[1] - a[1]).slice(0, 6), seen = rows.filter((r) => r.views != null);
+  const facts = [['הורדות מאז ההשקה', num(add('downloads'))]];
+  if (auto.length) facts.push(['הורדות ב-7 הימים האחרונים בדוח', num(rows.filter((r) => Date.parse(last.day) - Date.parse(r.day) < 7 * 864e5).reduce((s, r) => s + r.downloads, 0))], ['הורדות חוזרות', num(add('redownloads'))], ['עדכוני גרסה', num(add('updates'))]);
+  if (seen.length) facts.push([`צפיות בעמוד (עד ${dayHe(seen[seen.length - 1].day)})`, num(add('views'))]);
+  const why = !sync || sync.note === 'not_connected' ? 'המספרים נרשמו ידנית. החיבור האוטומטי מוכן ומחכה למפתח מאפל.'
+    : sync.ok ? `מתעדכן לבד פעם ביום, בערך ב-18:30. עודכן ${whenHe(sync.ran_at)}. אפל מפרסמת כל יום למחרת.`
+      : `העדכון מאפל לא הצליח ב-${whenHe(sync.ran_at)}: ${SHOP_WHY[sync.note] || (String(sync.note).startsWith('missing') ? 'חסרים פרטים בהגדרות השרת' : 'תקלה בשרת')}.`;
+  return `<dl>${facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>${auto.length > 1 ? columns(rows.slice(-60), 'downloads', 'הורדות') : ''}${top.length ? `<p>מדינות: ${top.map(([c, n]) => `${esc(land(c))} ${num(n)}`).join(', ')}</p>` : ''}<p class="soft">נכון ל-${dayHe(last.day)}. ${why}</p>`;
+}
+
 function draw(d) {
   const sum = (k) => d.daily.reduce((s, r) => s + r[k], 0), range = `ב-${d.days} הימים האחרונים`;
-  const store = d.store.filter((s) => s.store === 'ios'), downloads = store.reduce((s, r) => s + r.downloads, 0), last = store[store.length - 1];
   const maxUsers = Math.max(1, ...d.areas.map((a) => a.users));
   const state = (level, icon, text) => `<li class="state ${level}"><b aria-hidden="true">${icon}</b><span>${text}</span></li>`;
   const stale = d.care.chains.filter((c) => !c.prices || Date.now() - new Date(c.prices) > 3 * 864e5);
@@ -115,8 +135,8 @@ function draw(d) {
   ${card('המתכונים הנצפים', viewed(d.top_recipes, 'מתכון'), 'half', '', 's-content')}
   ${card('הכתבות הנצפות', viewed(d.top_articles, 'כתבה'), 'half')}
   ${card('תוכן וקהילה', `<p class="soft">מאז ההתחלה, לא רק בטווח שנבחר</p>${list([['מתכונים במאגר', num(d.content.catalog)], ['מתכונים שמשתמשים הוסיפו', num(d.content.by_users)], ['כתבות', num(d.content.articles)], ['מתכונים במועדפים', num(d.content.favorites)], ['פוסטים בקהילה', num(d.content.posts)], ['תגובות', num(d.content.comments)], ['הצטרפויות לקהילות', num(d.content.community_joins)], ['עוקבים', num(d.content.follows)], ['מקבלים התראות', num(d.content.push)]])}`, 'half')}
-  ${card('בחנות של אפל', `${last ? `${list([['הורדות', num(downloads)], ['צפיות בעמוד', num(store.reduce((s, r) => s + (r.views || 0), 0))]])}<p class="soft">עד ${dayHe(last.day)}. המספרים האלה נרשמים ידנית, לא מתעדכנים לבד.</p>` : '<p class="soft">עוד לא נרשמו נתונים מהחנות.</p>'}
-    <div class="links"><a href="https://appstoreconnect.apple.com/apps/6832597191/analytics" rel="noreferrer" target="_blank">הנתונים באפל</a><a href="https://play.google.com/console" rel="noreferrer" target="_blank">גוגל פליי</a><a href="https://admob.google.com" rel="noreferrer" target="_blank">הכנסות מפרסומות</a></div>`, 'half', '', 's-store')}
+  ${card('בחנות של אפל', `${storeCard(d)}
+    <div class="links"><a href="https://appstoreconnect.apple.com/apps/6832597191/analytics" rel="noreferrer" target="_blank">הנתונים באפל</a><a href="https://play.google.com/console" rel="noreferrer" target="_blank">גוגל פליי</a><a href="https://admob.google.com" rel="noreferrer" target="_blank">הכנסות מפרסומות</a></div>`, 'half', d.shop && d.shop.days.filter((r) => r.source === 'apple').length > 1 ? swap : '', 's-store')}
   ${card('מה דורש תשומת לב', `<ul class="rows">
     ${d.care.reports ? state('bad', '!', `${num(d.care.reports)} דיווחים מחכים לטיפול`) : state('good', '✓', 'אין דיווחים פתוחים')}
     ${d.care.waiting_posts ? state('warn', '!', `${num(d.care.waiting_posts)} פוסטים מחכים לבדיקה`) : state('good', '✓', 'אין פוסטים שמחכים לבדיקה')}
