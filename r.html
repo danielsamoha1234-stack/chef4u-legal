@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מתכון ב-CHEF4U</title>
+<meta property="og:title" content="מתכון ב-CHEF4U">
+<meta property="og:description" content="פותחים את המתכון באפליקציה: מצרכים, שלבים וכמויות לפי מספר הסועדים.">
+<meta name="robots" content="noindex">
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#F5F0E8;color:#1C1917;font-family:system-ui,"Segoe UI",Arial,sans-serif}
+main{width:min(420px,90vw);background:#fff;border-radius:24px;overflow:hidden;text-align:center;box-shadow:0 8px 30px rgba(0,0,0,.08)}
+img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+div{padding:22px}h1{font-size:24px;margin:0 0 6px}p{margin:0 0 18px;color:#57534E;line-height:1.5}
+a{display:block;padding:15px;border-radius:14px;font-weight:700;text-decoration:none;margin-top:10px}
+.go{background:#C2410C;color:#fff}.get{border:1px solid #D6D3D1;color:#1C1917}
+</style>
+</head>
+<body>
+<main><img id="photo" alt="" hidden><div>
+<h1 id="title">מתכון ב-CHEF4U</h1>
+<p id="note">יש לכם את האפליקציה? המתכון ייפתח בה.</p>
+<a class="go" id="open" href="chef4u://">פתיחה באפליקציה</a>
+<a class="get" href="https://apps.apple.com/app/id6832597191">הורדה לאייפון</a>
+</div></main>
+<script>
+// Only a recipe id is accepted from the address; the text is written as text, never as HTML.
+var id = new URLSearchParams(location.search).get('id') || '';
+if (/^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(id)) {
+  document.getElementById('open').href = 'chef4u://recipe/' + id;
+  fetch('https://tsyivjdhfjapmdpzmxzu.supabase.co/rest/v1/recipes?select=title,image_url&is_public=eq.true&id=eq.' + id, { headers: { apikey: 'sb_publishable_4UP70K7tJGN1KO2QMvBJ6Q_fj00vVAm' } })
+    .then(function (r) { return r.ok ? r.json() : []; })
+    .then(function (rows) {
+      if (!rows[0]) { document.getElementById('note').textContent = 'המתכון הזה כבר לא פתוח לכולם.'; return; }
+      document.getElementById('title').textContent = rows[0].title;
+      if (/^https:\/\//.test(rows[0].image_url || '')) { var p = document.getElementById('photo'); p.src = rows[0].image_url; p.hidden = false; }
+    }).catch(function () {});
+}
+</script>
+</body>
+</html>
